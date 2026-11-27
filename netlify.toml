@@ -1,0 +1,3 @@
+# Site statique, sans étape de construction : Netlify publie le dossier site/ tel quel.
+[build]
+  publish = "site"
