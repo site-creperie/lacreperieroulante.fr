@@ -80,7 +80,7 @@
       "priceRange": "16,90 € à 23,90 € par personne",
       "servesCuisine": "Crêpes et galettes bretonnes",
       "foundingDate": "2013",
-      "founder": { "@id": "https://lacreperieroulante.fr/mon-histoire.html#arnaud" },
+      "founder": { "@id": "https://lacreperieroulante.fr/mon-histoire#arnaud" },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Concarneau",
@@ -88,6 +88,7 @@
         "addressRegion": "Finistère",
         "addressCountry": "FR"
       },
+      "geo": { "@type": "GeoCoordinates", "latitude": 47.8753, "longitude": -3.9189 },
       "areaServed": [
         { "@type": "AdministrativeArea", "name": "Finistère" },
         { "@type": "AdministrativeArea", "name": "Morbihan" },
@@ -100,12 +101,6 @@
         { "@type": "City", "name": "Vannes" }
       ],
       "hasMap": "https://www.google.com/maps?cid=4715273533896884331",
-      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "56", "bestRating": "5" },
-      "review": [
-        { "@type": "Review", "author": { "@type": "Person", "name": "Albertini T." }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "Pendant près de 3 heures, l'intervenant a préparé des crêpes sans relâche, et toujours avec le sourire. Tous les invités se sont régalés." },
-        { "@type": "Review", "author": { "@type": "Person", "name": "Marie-Élodie O." }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "Les 48 invités ont adoré le concept et surtout la qualité de la prestation d'Arnaud. Les galettes de blé noir et les crêpes de froment étaient excellentes. Mention spéciale pour le caramel au beurre salé fait maison." },
-        { "@type": "Review", "author": { "@type": "Person", "name": "Stéphane P." }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "Arnaud est quelqu'un de très sympathique, qui aime son métier. Sa petite roulotte apporte une ambiance très conviviale. 45 invités servis sans faire trop attendre. La crêpe caramel beurre salé est juste une tuerie." }
-      ],
       "sameAs": [
         "https://www.google.com/maps?cid=4715273533896884331",
         "https://www.facebook.com/MoalicArnaud/",
@@ -159,6 +154,47 @@
       "provider": { "@id": "https://lacreperieroulante.fr/#entreprise" },
       "areaServed": [{ "@type": "AdministrativeArea", "name": "Finistère" }, { "@type": "AdministrativeArea", "name": "Morbihan" }],
       "description": "Je me déplace chez vous, à domicile. Apprendre à faire les pâtes à crêpes blé noir et froment, maîtriser les cuissons, sur votre propre billig ou sur la mienne."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lacreperieroulante.fr/#faq",
+      "isPartOf": {
+        "@id": "https://lacreperieroulante.fr/#site"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "De quel équipement ai-je besoin sur place ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Je travaille aussi bien en intérieur qu'en extérieur : j'ai tout le matériel adapté pour les deux. Idéalement, un emplacement extérieur stable d'environ 3m × 3m pour la roulotte en bois, et autant pour le barnum. À défaut, je m'installe à l'intérieur de votre espace de réception sur tables. Une prise électrique 16 ampères suffit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Votre food truck se déplace-t-il loin de Concarneau ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "J'interviens uniquement dans le Finistère et le Morbihan : Quimper, Lorient, Vannes, Brest, Auray, Bénodet. Les frais de déplacement sont calculés à 0,75 € au kilomètre parcouru au départ de Concarneau et figurent clairement sur le devis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment gérer les allergies et régimes spécifiques ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La galette de blé noir contient zéro allergène : elle est faite uniquement avec de la farine de blé noir, de l'eau et du sel de Guérande. Naturellement sans gluten, parfaite pour les invités intolérants ou allergiques. J'adapte aussi garnitures et formules pour les régimes végétariens, sans lactose et autres allergies : il suffit de me signaler les contraintes dans le formulaire ou par téléphone à la prise de contact."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Proposez-vous des cours pour apprendre à faire des crêpes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Je me déplace à domicile dans le Finistère et le Morbihan, en cours particulier ou collectif, et même en couple : préparer les pâtes de blé noir et de froment, maîtriser les cuissons, sur votre billig ou sur la mienne. Le cours peut aussi s'offrir en cadeau."
+          }
+        }
+      ]
     }
   ]
 }
@@ -185,12 +221,12 @@
         <li><a href="#engagements">Qualité</a></li>
         <li><a href="#avis">Avis</a></li>
         <li><a href="#devis">Votre projet</a></li>
-        <li><a href="mon-histoire.html">Mon histoire</a></li>
+        <li><a href="/mon-histoire">Mon histoire</a></li>
       </ul>
     </nav>
 
     <div class="nav-actions">
-      <a href="menu.html" class="nav-menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3v8a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3"/><path d="M9 13v8"/><path d="M17 21V3c-2 1.5-3 4-3 7 0 2 1 3 3 3"/></svg><span>Menus <span class="nav-menu-suite">&amp; tarifs</span></span></a>
+      <a href="/menu" class="nav-menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3v8a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3"/><path d="M9 13v8"/><path d="M17 21V3c-2 1.5-3 4-3 7 0 2 1 3 3 3"/></svg><span>Menus <span class="nav-menu-suite">&amp; tarifs</span></span></a>
       <a href="tel:+33614360327" class="nav-cta btn-hover-glow" aria-label="Appeler La Crêperie Roulante">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
@@ -308,7 +344,7 @@
     <div class="section-head scroll-reveal">
       <span class="eyebrow">Mes prestations</span>
       <h2>Une roulotte, quatre <em>occasions</em> de se régaler</h2>
-      <p>J'adapte <a class="lien-texte" href="menu.html">les formules</a> et les mets en fonction de vos envies, dans la roulotte en bois, sous mon barnum ou directement dans votre espace de réception.</p>
+      <p>J'adapte <a class="lien-texte" href="/menu">les formules</a> et les mets en fonction de vos envies, dans la roulotte en bois, sous mon barnum ou directement dans votre espace de réception.</p>
     </div>
 
     <div class="services-zigzag">
@@ -396,7 +432,7 @@
         <div class="service-text glowing-border-card scroll-reveal delay-1">
           <div class="service-num">04 / Apprendre</div>
           <h3>Cours de crêpes, collectifs &amp; particuliers</h3>
-          <p>Je me déplace chez vous, à domicile. Apprendre à faire les pâtes à crêpes blé noir et froment, maîtriser les cuissons, sur votre propre billig, ou sur la mienne si vous n'en avez pas. Petit comité ou cours particulier, je transmets <a class="lien-texte" href="mon-histoire.html">mon savoir-faire</a>.</p>
+          <p>Je me déplace chez vous, à domicile. Apprendre à faire les pâtes à crêpes blé noir et froment, maîtriser les cuissons, sur votre propre billig, ou sur la mienne si vous n'en avez pas. Petit comité ou cours particulier, je transmets <a class="lien-texte" href="/mon-histoire">mon savoir-faire</a>.</p>
           <div class="service-tags">
             <span class="service-tag">Cours particuliers</span>
             <span class="service-tag">Cours collectifs</span>
@@ -497,7 +533,7 @@
           </div>
           <div>
             <h3>Garnitures cuisinées fraîches</h3>
-            <p>Champignons et oignons confits cuisinés aux herbes du jardin. Caramel au beurre salé maison, à la véritable vanille de Madagascar. Aucun produit congelé, aucun additif. <a href="mon-histoire.html#parcours" class="commit-link">Voir mon prix du caramel →</a></p>
+            <p>Champignons et oignons confits cuisinés aux herbes du jardin. Caramel au beurre salé maison, à la véritable vanille de Madagascar. Aucun produit congelé, aucun additif. <a href="/mon-histoire#parcours" class="commit-link">Voir mon prix du caramel →</a></p>
           </div>
         </article>
 
@@ -532,7 +568,7 @@
         <p class="flambee-question">Pourquoi flamber mes crêpes sur la billig&nbsp;?</p>
         <p>Il faut du fun et du spectacle pour les clients et moi-même&nbsp;! L'originalité permet de ne pas s'ennuyer&nbsp;! Plus c'est beau, plus c'est bon&nbsp;! Autant s'amuser&nbsp;!</p>
       </div>
-      <p class="flambee-menu">La crêpe flambée est disponible dans le <a class="lien-texte" href="menu.html#formule-gourmand">menu Gourmand</a>.</p>
+      <p class="flambee-menu">La crêpe flambée est disponible dans le <a class="lien-texte" href="/menu#formule-gourmand">menu Gourmand</a>.</p>
     </div>
   </div>
 </section>
@@ -574,7 +610,7 @@
           </div>
           <div class="step-tag">Étape 2</div>
           <h3>Devis gratuit, sur mesure, sous 48h</h3>
-          <p>Vous recevez un devis clair : <a class="lien-texte" href="menu.html">formule choisie</a>, garnitures, frais de déplacement*, <a class="lien-texte" href="menu.html#options">options</a> vaisselle, barnum et ses murs, guirlande lumineuse, mange-debout et leurs housses, tabourets. Pas d'engagement avant validation.</p>
+          <p>Vous recevez un devis clair : <a class="lien-texte" href="/menu">formule choisie</a>, garnitures, frais de déplacement*, <a class="lien-texte" href="/menu#options">options</a> vaisselle, barnum et ses murs, guirlande lumineuse, mange-debout et leurs housses, tabourets. Pas d'engagement avant validation.</p>
           <p class="step-note">* 0,75 € par kilomètre parcouru, au départ de Concarneau.</p>
         </div>
         <div class="step scroll-reveal delay-2">
@@ -839,7 +875,7 @@
           <li>Pâtes élaborées à la main et farine bio du moulin de Kerveguen</li>
           <li>Garnitures cuisinées avec des produits frais et de l'amour</li>
           <li>J'ai tout le matériel adapté : billig élec ou gaz, table, caisson isotherme</li>
-          <li><a class="lien-texte" href="menu.html">Forfait à volonté par personne</a></li>
+          <li><a class="lien-texte" href="/menu">Forfait à volonté par personne</a></li>
           <li>Formule adaptée à vos envies et vos contraintes</li>
         </ul>
 
@@ -997,7 +1033,7 @@
           Votre food truck se déplace-t-il loin de Concarneau ?
           <span class="faq-icon" aria-hidden="true">+</span>
         </button></h3>
-        <div class="faq-a" id="faq-r2" role="region" aria-labelledby="faq-q2"><p>J'interviens uniquement dans le Finistère et le Morbihan : Quimper, Lorient, Vannes, Brest, Auray, Bénodet. Les <a class="lien-texte" href="menu.html#calc">frais de déplacement</a> sont calculés à 0,75 € au kilomètre parcouru au départ de Concarneau et figurent clairement sur le devis.</p></div>
+        <div class="faq-a" id="faq-r2" role="region" aria-labelledby="faq-q2"><p>J'interviens uniquement dans le Finistère et le Morbihan : Quimper, Lorient, Vannes, Brest, Auray, Bénodet. Les <a class="lien-texte" href="/menu#calc">frais de déplacement</a> sont calculés à 0,75 € au kilomètre parcouru au départ de Concarneau et figurent clairement sur le devis.</p></div>
       </div>
 
       <div class="faq-item">
@@ -1043,10 +1079,10 @@
       <nav class="footer-col" aria-label="À découvrir">
         <h2 class="footer-titre">À découvrir</h2>
         <ul>
-          <li><a href="menu.html">Menus et tarifs</a></li>
-          <li><a href="menu.html#calc">Estimer mon budget</a></li>
-          <li><a href="mon-histoire.html">Mon histoire</a></li>
-          <li><a href="mon-histoire.html#campings">Les campings partenaires</a></li>
+          <li><a href="/menu">Menus et tarifs</a></li>
+          <li><a href="/menu#calc">Estimer mon budget</a></li>
+          <li><a href="/mon-histoire">Mon histoire</a></li>
+          <li><a href="/mon-histoire#campings">Les campings partenaires</a></li>
           <li><a href="#devis">Demander un devis</a></li>
         </ul>
       </nav>
@@ -1068,8 +1104,8 @@
     <div class="footer-bottom">
       <span>© <span class="annee"></span> La Crêperie Roulante · Tous droits réservés</span>
       <div class="footer-liens">
-        <a href="mentions-legales.html">Mentions légales</a>
-        <a href="politique-de-confidentialite.html">Politique de confidentialité</a>
+        <a href="/mentions-legales">Mentions légales</a>
+        <a href="/politique-de-confidentialite">Politique de confidentialité</a>
         <a href="https://share.google/anN87UgCsGuSDMUtO" target="_blank" rel="noopener">Fiche Google</a>
       </div>
     </div>

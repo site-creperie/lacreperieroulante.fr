@@ -1,0 +1,7 @@
+# Une seule adresse par page : les versions .html renvoient vers l'adresse sans extension.
+# merci.html n'est pas redirigée (cible du formulaire de devis, voir assets/script.js).
+/index.html                          /                              301!
+/menu.html                           /menu                          301!
+/mon-histoire.html                   /mon-histoire                  301!
+/mentions-legales.html               /mentions-legales              301!
+/politique-de-confidentialite.html   /politique-de-confidentialite  301!

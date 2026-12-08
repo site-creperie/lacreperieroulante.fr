@@ -51,3 +51,11 @@ python -m http.server 8791 --directory site
 ```
 
 puis ouvrir http://localhost:8791
+
+Les liens internes utilisent les adresses sans extension (`/menu`, `/mon-histoire`), servies par Netlify depuis les fichiers `.html`. Le serveur Python ne fait pas cette correspondance : pour cliquer dans le site en local, utiliser plutôt `npx serve site` (adresses sans extension prises en charge).
+
+## Adresses et redirections
+
+- Chaque page a une seule adresse, sans `.html` : liens internes, balise canonical, sitemap et JSON-LD l'emploient tous.
+- `site/_redirects` renvoie en 301 les anciennes adresses `.html` (et `/index.html`) vers ces adresses.
+- `merci.html` garde son adresse : c'est la cible du formulaire de devis.
