@@ -1241,3 +1241,72 @@ img.badge-sticker { height: auto; filter: drop-shadow(0 6px 12px rgba(26,26,26,0
   .hero-extras { padding-top: 8px; }
 }
 
+
+/* =====================================================================
+   Pages de contenu générées (outils/generer.py) : événements, mariage,
+   entreprises, version anglaise. Mêmes variables et composants que le site.
+   ===================================================================== */
+.page-hero { padding-bottom: 2rem; }
+.page-hero .eyebrow { margin-top: 4px; position: relative; z-index: 2; }
+.page-chapo { max-width: 760px; margin: 0 auto 26px; font-size: 1.15rem; line-height: 1.7; color: var(--ink-soft); position: relative; z-index: 2; }
+.page-chapo strong { color: var(--ink); }
+.page-hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; position: relative; z-index: 2; }
+.page-hero-ctas .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; }
+.page-hero-image { max-width: 1000px; }
+.page-hero-figure { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-card); }
+.page-hero-figure img { width: 100%; height: auto; }
+
+.page-contenu { padding: 4rem 0 3rem; }
+.prose { max-width: 820px; margin: 0 auto; }
+.prose h2 { margin: 3rem 0 1.1rem; }
+.prose h2:first-child { margin-top: 0; }
+.prose h3 { margin: 2rem 0 .7rem; }
+.prose p, .prose li { font-size: 1.08rem; line-height: 1.78; color: var(--ink-soft); }
+.prose p { margin-bottom: 18px; }
+.prose strong { color: var(--ink); font-weight: 700; }
+.prose ul, .prose ol { margin: 0 0 22px 1.3rem; }
+.prose li { margin-bottom: 8px; padding-left: 4px; }
+.prose blockquote { margin: 28px 0; padding: 22px 26px; background: var(--white); border-left: 4px solid var(--terra); border-radius: 0 var(--radius) var(--radius) 0; box-shadow: var(--shadow-soft); }
+.prose blockquote p { margin-bottom: 8px; font-style: italic; color: var(--ink); }
+.prose blockquote p:last-child { margin-bottom: 0; font-style: normal; font-size: .95rem; color: var(--ink-soft); }
+.prose-figure { margin: 30px 0; }
+.prose-figure img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow-soft); }
+.prose-figure figcaption { margin-top: 10px; font-size: .92rem; color: var(--ink-soft); text-align: center; }
+
+.tableau-defile { overflow-x: auto; margin: 22px 0 10px; border-radius: var(--radius); box-shadow: var(--shadow-soft); background: var(--white); }
+.prose table { width: 100%; border-collapse: collapse; font-size: 1rem; min-width: 520px; }
+.prose th, .prose td { padding: 13px 16px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--ink); }
+.prose thead th { background: var(--paper); font-family: var(--font-titre); font-weight: 600; }
+.prose tbody tr:last-child th, .prose tbody tr:last-child td { border-bottom: none; }
+.prose td:last-child { color: var(--ink-soft); }
+.tableau-prix td:nth-child(2), .tableau-prix td:nth-child(3) { white-space: nowrap; font-weight: 700; color: var(--terra-action); }
+.prix-note { font-size: .98rem !important; }
+
+.faq-page { padding-top: 3rem; }
+.faq-page .section-head { margin-bottom: 2.5rem; }
+.faq-page .faq-item.open .faq-a { max-height: 900px; }
+
+.liens-page { padding: 2rem 0 4rem; }
+.liens-page .section-head { margin-bottom: 1.6rem; }
+.cartes-liens { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; max-width: 1000px; margin: 0 auto; }
+.carte-lien { display: flex; flex-direction: column; gap: 8px; padding: 22px 24px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-soft); transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease; }
+.carte-lien:hover { transform: translateY(-3px); box-shadow: var(--shadow-card); border-color: var(--terra-soft); }
+.carte-lien-titre { font-family: var(--font-titre); font-weight: 600; font-size: 1.15rem; color: var(--terra-action); }
+.carte-lien-titre::after { content: ' →'; }
+.carte-lien-texte { font-size: .97rem; line-height: 1.55; color: var(--ink-soft); }
+
+.bandeau-devis { padding: 4.5rem 0; background: var(--paper); text-align: center; }
+.bandeau-devis h2 { margin-bottom: 12px; }
+.bandeau-devis h2 em { color: var(--terra); font-style: italic; }
+.bandeau-devis p { max-width: 640px; margin: 0 auto 24px; color: var(--ink-soft); font-size: 1.08rem; }
+
+/* Liens « En savoir plus » ajoutés sous les prestations de l'accueil */
+.service-plus { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.service-plus a { font-weight: 700; color: var(--terra-action); text-decoration: underline; text-underline-offset: 3px; min-height: 24px; display: inline-block; }
+.service-plus a:hover { color: var(--terra-action-hover); }
+
+@media (max-width: 768px) {
+  .page-contenu { padding: 2.5rem 0 2rem; }
+  .page-chapo { font-size: 1.05rem; }
+  .prose p, .prose li { font-size: 1.02rem; }
+}

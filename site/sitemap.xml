@@ -1,8 +1,89 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lacreperieroulante.fr/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
-  <url><loc>https://lacreperieroulante.fr/menu</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
-  <url><loc>https://lacreperieroulante.fr/mon-histoire</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://lacreperieroulante.fr/mentions-legales</loc><lastmod>2026-12-08</lastmod><priority>0.3</priority></url>
-  <url><loc>https://lacreperieroulante.fr/politique-de-confidentialite</loc><lastmod>2026-12-08</lastmod><priority>0.3</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://lacreperieroulante.fr/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/"/>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/evenements</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/food-truck-crepes-mariage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/food-truck-crepes-mariage"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/weddings"/>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/menu</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/menu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/menu"/>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/"/>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/food-truck-anniversaire</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/lendemain-de-mariage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/traiteur-crepes-entreprise</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/en/menu</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/menu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/menu"/>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/en/weddings</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/food-truck-crepes-mariage"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/weddings"/>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/mon-histoire</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/mon-histoire"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/my-story"/>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/en/my-story</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/mon-histoire"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/my-story"/>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/mentions-legales</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/politique-de-confidentialite</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
