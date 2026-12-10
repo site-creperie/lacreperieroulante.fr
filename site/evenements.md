@@ -1,0 +1,64 @@
+# Un food truck crêpes pour tous vos événements
+
+Je loue ma roulotte à crêpes avec le crêpier : moi. Je cuis galettes de blé noir et crêpes de froment devant vos invités, à volonté, pour un mariage, un anniversaire, un baptême ou une fête de village, dans un rayon d'environ une heure autour de Concarneau. Les formules vont de **16,90 € à 23,90 € par personne**, dès 30 invités.
+
+## Les événements où je m'installe
+
+Chaque événement a son rythme. Un repas de mariage ne se sert pas comme un goûter d'anniversaire, et un brunch du lendemain n'a rien d'un déjeuner d'équipe. J'adapte la formule, l'heure d'arrivée et l'installation à ce que vous préparez.
+
+| Événement | Ce que je propose | En savoir plus |
+|---|---|---|
+| Mariage | Repas principal ou buffet animé, galettes puis crêpes à volonté | [Food truck crêpes pour mariage](https://lacreperieroulante.fr/food-truck-crepes-mariage) |
+| Lendemain de mariage | Brunch détendu, souvent dans le même lieu que la veille | [Brunch du lendemain](https://lacreperieroulante.fr/lendemain-de-mariage) |
+| Anniversaire | Repas ou goûter, tarif enfant pour les moins de 12 ans | [Food truck anniversaire](https://lacreperieroulante.fr/food-truck-anniversaire) |
+| Baptême, communion, profession de foi | Repas de famille après la cérémonie, à la maison ou en salle | Sur devis, détails par téléphone |
+| Fêtes de famille | Crémaillère, cousinade, fiançailles, noces d'or | Sur devis |
+| Concert, fête de village, kermesse | Service en continu pour un public nombreux | Sur devis |
+| Séminaire, porte ouverte, pot de départ | Une animation autant qu'un repas | [Traiteur crêpes pour entreprises](https://lacreperieroulante.fr/traiteur-crepes-entreprise) |
+
+## Les formules, pour tous les événements
+
+| Formule à volonté | Adulte | Enfant (< 12 ans) | Ce qu'elle comprend |
+|---|---|---|---|
+| Complète | 16,90 € | 10,90 € | œuf, jambon, fromage ; crêpes beurre-sucre, Nutella, confiture du jardin |
+| Forestier | 19,90 € | 11,90 € | + champignons cuisinés et chèvre ; chocolat, caramel au beurre salé maison |
+| Rennais | 20,90 € | 11,90 € | 2 galettes saucisses fermières, oignons confits ; crêpes du Forestier |
+| Gourmand | 23,90 € | 12,90 € | + oignons confits, saumon fumé, andouille ; banane, chantilly, miel, crêpe flambée |
+
+Toutes les formules sont **à volonté** : je continue de cuire tant que vos invités ont faim. Pour un groupe de moins de 30 personnes, appelez-moi, je propose une formule adaptée.
+
+## Comment je m'installe
+
+J'arrive **une heure avant le service** avec la roulotte en bois. Il me faut un emplacement stable d'environ 3 m × 3 m, et autant pour le barnum si vous le prenez en option. Pas de place dehors ? Je m'installe à l'intérieur de votre salle, sur tables. Une prise électrique de 16 ampères suffit, et je viens avec mes billigs électriques ou au gaz, ma table et mon caisson isotherme.
+
+En option, je fournis le barnum (50 €) et ses murs (10 €), une guirlande lumineuse (10 €), des mange-debout (7 € pièce), leurs housses (2 €) et des tabourets (2 € pièce). La vaisselle est à 2 € par personne : assiettes carrées, couverts en inox et serviettes. Tout est détaillé sur la page [menus et tarifs](https://lacreperieroulante.fr/menu).
+
+## Où j'interviens
+
+Je me déplace dans un rayon d'environ **une heure de route autour de Concarneau** : jusqu'à Brest et Landerneau au nord-ouest, Carhaix-Plouguer au nord, Pontivy et Vannes à l'est. Quimper, Bénodet, Fouesnant, Quimperlé, Lorient et Auray sont dans la zone. Le déplacement est facturé 0,75 € par kilomètre, sur le trajet aller, et figure sur le devis.
+
+Mes prestations ont lieu de **début mai à fin octobre**. L'hiver, je travaille en Savoie, mais je reste joignable pour vos devis : vous pouvez réserver votre date dès janvier.
+
+## Questions fréquentes
+
+### Combien de temps dure le service ?
+
+Il dure le temps qu'il faut pour que tout le monde soit rassasié, puisque les formules sont à volonté. Pour un anniversaire de 50 personnes, un client a noté que j'avais cuit pendant près de 3 heures sans relâche. On cale ensemble l'heure de début et de fin au moment du devis.
+
+### Que se passe-t-il s'il pleut ?
+
+Je travaille aussi bien dedans que dehors. Le barnum en option, avec ses murs, abrite le stand et une partie des invités. Si la météo se gâte vraiment, je m'installe à l'intérieur de votre salle sur tables.
+
+### Pouvez-vous gérer les allergies et les régimes particuliers ?
+
+Oui. La galette de blé noir est faite uniquement de farine de blé noir, d'eau et de sel de Guérande : elle est naturellement sans gluten. J'adapte les garnitures pour les végétariens, les régimes sans lactose et les allergies, et je propose un menu sans porc (jambon de dinde ou de poulet, pastrami de bœuf ou de dinde). Il suffit de me le dire lors de la demande de devis.
+
+### Combien de temps à l'avance faut-il réserver ?
+
+Dès que vous avez la date et le lieu, demandez votre devis : il est gratuit, il arrive sous 48 h et il ne vous engage à rien avant validation.
+
+---
+
+La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
+Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
+Page web : https://lacreperieroulante.fr/evenements · Mise à jour : 2026-12-09

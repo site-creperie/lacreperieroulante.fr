@@ -4,23 +4,35 @@
 
 ## L'essentiel
 
-- Prestations : mariages et lendemains de noces, anniversaires et fêtes privées, séminaires et portes ouvertes d'entreprise, cours de crêpes à domicile.
-- Formules à volonté de 16,90 € à 23,90 € par personne : Complète (16,90 €), Forestier (19,90 €), Rennais (20,90 €), Gourmand (23,90 €).
-- Frais de déplacement : 0,75 € par kilomètre au départ de Concarneau, indiqués sur le devis.
-- Zone : environ une heure de route autour de Concarneau, de Brest et Landerneau à Carhaix-Plouguer, Pontivy et Vannes, dont Quimper, Bénodet, Fouesnant, Quimperlé, Lorient et Auray.
-- Menu sans porc sur demande : jambon de dinde ou de poulet, pastrami de bœuf ou de dinde.
-- Galette de blé noir naturellement sans gluten (farine de blé noir, eau, sel de Guérande) ; formules adaptées aux régimes végétariens, sans lactose et aux allergies.
+- Prestations : mariages et lendemains de noces, anniversaires, baptêmes, communions et fêtes de famille, séminaires et portes ouvertes d'entreprise, cours de crêpes à domicile.
+- Formules à volonté de 16,90 € à 23,90 € par personne, dès 30 invités : Complète (16,90 €), Forestier (19,90 €), Rennais (20,90 €), Gourmand (23,90 €). Tarif enfant (moins de 12 ans) de 10,90 € à 12,90 €.
+- Frais de déplacement : 0,75 € par kilomètre, trajet aller au départ de Concarneau, indiqués sur le devis.
+- Zone : environ une heure de route autour de Concarneau, dont Quimper, Brest, Landerneau, Carhaix-Plouguer, Bénodet, Fouesnant, Quimperlé, Lorient, Pontivy, Auray et Vannes.
+- Saison des prestations : de début mai à fin octobre ; devis toute l'année.
+- Galette de blé noir naturellement sans gluten (farine de blé noir, eau, sel de Guérande) ; formules végétariennes, sans lactose ; menu sans porc sur demande (jambon de dinde ou de poulet, pastrami de bœuf ou de dinde).
 - Premier prix du concours de caramel au beurre salé créatif de Moëlan-sur-Mer (2018).
 - L'été, présent sur 4 campings partenaires de la région concarnoise.
+- Contact : +33 6 14 36 03 27 · lacreperieroulante@gmail.com · devis gratuit sous 48 h : https://lacreperieroulante.fr/#devis
 
-## Pages
+Chaque page du site existe aussi en Markdown : ajouter `.md` à l'adresse (accueil : /index.md).
 
-- [Accueil, prestations et devis](https://lacreperieroulante.fr/)
-- [Menus et tarifs, calculateur de devis](https://lacreperieroulante.fr/menu)
-- [Mon histoire : Arnaud Moalic et les campings partenaires](https://lacreperieroulante.fr/mon-histoire)
+## Pages principales
 
-## Contact
+- [Accueil](https://lacreperieroulante.fr/index.md): prestations (mariages, anniversaires, entreprises, cours de crêpes), engagements qualité, avis clients, FAQ et formulaire de devis.
+- [Menus et tarifs](https://lacreperieroulante.fr/menu.md): les 4 formules à volonté (16,90 € à 23,90 € par personne), tarifs enfants, options et calculateur de devis.
+- [Mon histoire](https://lacreperieroulante.fr/mon-histoire.md): le parcours d'Arnaud Moalic (crêpier diplômé en 2010, entreprise créée en 2013, prix du caramel au beurre salé 2018) et les 4 campings partenaires de l'été.
 
-- Téléphone : +33 6 14 36 03 27
-- E-mail : lacreperieroulante@gmail.com
-- Devis gratuit : https://lacreperieroulante.fr/#devis
+## Événements
+
+- [Événements](https://lacreperieroulante.fr/evenements.md): tous les événements où la roulotte s'installe, avec les formules, la logistique et les liens vers chaque prestation.
+- [Mariage](https://lacreperieroulante.fr/food-truck-crepes-mariage.md): le repas de mariage en food truck crêpes, avec un exemple de budget pour 80 invités, le déroulé du jour J et les questions des mariés.
+- [Anniversaire](https://lacreperieroulante.fr/food-truck-anniversaire.md): l'anniversaire avec un crêpier à domicile, du goûter d'enfants à la fête des 50 ans, avec un exemple de budget adultes et enfants.
+- [Lendemain de mariage](https://lacreperieroulante.fr/lendemain-de-mariage.md): le brunch du lendemain de mariage (retour de noces) en crêpes à volonté, avec un exemple de budget pour 40 invités.
+
+## Entreprises
+
+- [Entreprises](https://lacreperieroulante.fr/traiteur-crepes-entreprise.md): le food truck crêpes pour les entreprises (séminaires, portes ouvertes, pots de départ, déjeuners d'équipe), avec un exemple de budget pour 60 personnes.
+
+## Other language
+
+- [English version / llms.txt in English](https://lacreperieroulante.fr/en/llms.txt)

@@ -11,6 +11,10 @@
 <meta name="geo.region" content="FR-29">
 <meta name="geo.placename" content="Concarneau">
 <link rel="canonical" href="https://lacreperieroulante.fr/">
+<link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/">
+<link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/">
+<link rel="alternate" hreflang="x-default" href="https://lacreperieroulante.fr/">
+<link rel="alternate" type="text/markdown" href="https://lacreperieroulante.fr/index.md">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
 <meta property="og:site_name" content="La Crêperie Roulante">
@@ -119,40 +123,43 @@
     {
       "@type": "Service",
       "@id": "https://lacreperieroulante.fr/#service-mariage",
+      "url": "https://lacreperieroulante.fr/food-truck-crepes-mariage",
       "name": "Repas de mariage et brunch du lendemain en crêpes et galettes",
       "serviceType": "Food truck crêpes et traiteur pour mariage",
       "provider": { "@id": "https://lacreperieroulante.fr/#entreprise" },
-      "areaServed": [{ "@type": "AdministrativeArea", "name": "Finistère" }, { "@type": "AdministrativeArea", "name": "Morbihan" }],
+      "areaServed": [{ "@type": "City", "name": "Concarneau" }, { "@type": "City", "name": "Quimper" }, { "@type": "City", "name": "Brest" }, { "@type": "City", "name": "Landerneau" }, { "@type": "City", "name": "Carhaix-Plouguer" }, { "@type": "City", "name": "Lorient" }, { "@type": "City", "name": "Pontivy" }, { "@type": "City", "name": "Vannes" }],
       "description": "Dans le respect des traditions, je confectionne le repas du plus beau jour de votre vie : galettes de blé noir et crêpes élaborées à la main.",
       "offers": { "@type": "Offer", "priceCurrency": "EUR", "priceSpecification": { "@type": "UnitPriceSpecification", "minPrice": "16.90", "priceCurrency": "EUR", "unitText": "par personne" } }
     },
     {
       "@type": "Service",
       "@id": "https://lacreperieroulante.fr/#service-anniversaire",
+      "url": "https://lacreperieroulante.fr/food-truck-anniversaire",
       "name": "Anniversaires et événements privés",
       "serviceType": "Food truck crêpes pour anniversaire et événement privé",
       "provider": { "@id": "https://lacreperieroulante.fr/#entreprise" },
-      "areaServed": [{ "@type": "AdministrativeArea", "name": "Finistère" }, { "@type": "AdministrativeArea", "name": "Morbihan" }],
+      "areaServed": [{ "@type": "City", "name": "Concarneau" }, { "@type": "City", "name": "Quimper" }, { "@type": "City", "name": "Brest" }, { "@type": "City", "name": "Landerneau" }, { "@type": "City", "name": "Carhaix-Plouguer" }, { "@type": "City", "name": "Lorient" }, { "@type": "City", "name": "Pontivy" }, { "@type": "City", "name": "Vannes" }],
       "description": "Crêpes salées, crêpes sucrées, le tout préparé sous vos yeux pendant que vous profitez avec vos invités.",
       "offers": { "@type": "Offer", "priceCurrency": "EUR", "priceSpecification": { "@type": "UnitPriceSpecification", "minPrice": "16.90", "priceCurrency": "EUR", "unitText": "par personne" } }
     },
     {
       "@type": "Service",
       "@id": "https://lacreperieroulante.fr/#service-entreprise",
+      "url": "https://lacreperieroulante.fr/traiteur-crepes-entreprise",
       "name": "Séminaires et portes ouvertes",
       "serviceType": "Food truck crêpes pour entreprise et séminaire",
       "provider": { "@id": "https://lacreperieroulante.fr/#entreprise" },
-      "areaServed": [{ "@type": "AdministrativeArea", "name": "Finistère" }, { "@type": "AdministrativeArea", "name": "Morbihan" }],
+      "areaServed": [{ "@type": "City", "name": "Concarneau" }, { "@type": "City", "name": "Quimper" }, { "@type": "City", "name": "Brest" }, { "@type": "City", "name": "Landerneau" }, { "@type": "City", "name": "Carhaix-Plouguer" }, { "@type": "City", "name": "Lorient" }, { "@type": "City", "name": "Pontivy" }, { "@type": "City", "name": "Vannes" }],
       "description": "Une crêperie ambulante installée dans votre cour, votre jardin ou votre espace de séminaire. Une animation autant qu'un repas, sans logistique côté entreprise.",
       "offers": { "@type": "Offer", "priceCurrency": "EUR", "priceSpecification": { "@type": "UnitPriceSpecification", "minPrice": "16.90", "priceCurrency": "EUR", "unitText": "par personne" } }
     },
     {
       "@type": "Service",
       "@id": "https://lacreperieroulante.fr/#service-cours",
-      "name": "Cours de crêpes à domicile en Finistère et Morbihan",
+      "name": "Cours de crêpes à domicile autour de Concarneau",
       "serviceType": "Cours pour apprendre à faire des crêpes et des galettes",
       "provider": { "@id": "https://lacreperieroulante.fr/#entreprise" },
-      "areaServed": [{ "@type": "AdministrativeArea", "name": "Finistère" }, { "@type": "AdministrativeArea", "name": "Morbihan" }],
+      "areaServed": [{ "@type": "City", "name": "Concarneau" }, { "@type": "City", "name": "Quimper" }, { "@type": "City", "name": "Brest" }, { "@type": "City", "name": "Landerneau" }, { "@type": "City", "name": "Carhaix-Plouguer" }, { "@type": "City", "name": "Lorient" }, { "@type": "City", "name": "Pontivy" }, { "@type": "City", "name": "Vannes" }],
       "description": "Je me déplace chez vous, à domicile. Apprendre à faire les pâtes à crêpes blé noir et froment, maîtriser les cuissons, sur votre propre billig ou sur la mienne."
     },
     {
@@ -175,7 +182,7 @@
           "name": "Votre food truck se déplace-t-il loin de Concarneau ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "J'interviens uniquement dans le Finistère et le Morbihan : Quimper, Lorient, Vannes, Brest, Auray, Bénodet. Les frais de déplacement sont calculés à 0,75 € au kilomètre parcouru au départ de Concarneau et figurent clairement sur le devis."
+            "text": "J'interviens dans un rayon d'environ une heure de route autour de Concarneau : Brest, Landerneau, Carhaix-Plouguer, Pontivy et Vannes en sont les limites, avec Quimper, Bénodet, Lorient et Auray entre les deux. Les frais de déplacement sont calculés à 0,75 € au kilomètre parcouru au départ de Concarneau et figurent clairement sur le devis."
           }
         },
         {
@@ -191,7 +198,7 @@
           "name": "Proposez-vous des cours pour apprendre à faire des crêpes ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Oui. Je me déplace à domicile dans le Finistère et le Morbihan, en cours particulier ou collectif, et même en couple : préparer les pâtes de blé noir et de froment, maîtriser les cuissons, sur votre billig ou sur la mienne. Le cours peut aussi s'offrir en cadeau."
+            "text": "Oui. Je me déplace à domicile, dans un rayon d'environ une heure autour de Concarneau, en cours particulier ou collectif, et même en couple : préparer les pâtes de blé noir et de froment, maîtriser les cuissons, sur votre billig ou sur la mienne. Le cours peut aussi s'offrir en cadeau."
           }
         }
       ]
@@ -217,8 +224,8 @@
 
     <nav aria-label="Navigation principale">
       <ul class="nav-links" id="navLinks">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#engagements">Qualité</a></li>
+        <li><a href="/evenements">Événements</a></li>
+        <li><a href="/traiteur-crepes-entreprise">Entreprises</a></li>
         <li><a href="#avis">Avis</a></li>
         <li><a href="#devis">Votre projet</a></li>
         <li><a href="/mon-histoire">Mon histoire</a></li>
@@ -371,6 +378,7 @@
             <span class="service-tag">Buffet animé</span>
             <span class="service-tag">Dès 30 invités</span>
           </div>
+          <p class="service-plus"><a href="/food-truck-crepes-mariage">Le food truck pour votre mariage</a><a href="/lendemain-de-mariage">Le brunch du lendemain</a></p>
         </div>
       </article>
 
@@ -396,6 +404,7 @@
             <span class="service-tag">Fêtes de famille</span>
             <span class="service-tag">Concert</span>
           </div>
+          <p class="service-plus"><a href="/food-truck-anniversaire">Le crêpier pour votre anniversaire</a><a href="/evenements">Tous les événements</a></p>
         </div>
       </article>
 
@@ -419,6 +428,7 @@
             <span class="service-tag">Pots de départ</span>
             <span class="service-tag">Portes ouvertes</span>
           </div>
+          <p class="service-plus"><a href="/traiteur-crepes-entreprise">Les prestations pour les entreprises</a></p>
         </div>
       </article>
 
@@ -1033,7 +1043,7 @@
           Votre food truck se déplace-t-il loin de Concarneau ?
           <span class="faq-icon" aria-hidden="true">+</span>
         </button></h3>
-        <div class="faq-a" id="faq-r2" role="region" aria-labelledby="faq-q2"><p>J'interviens uniquement dans le Finistère et le Morbihan : Quimper, Lorient, Vannes, Brest, Auray, Bénodet. Les <a class="lien-texte" href="/menu#calc">frais de déplacement</a> sont calculés à 0,75 € au kilomètre parcouru au départ de Concarneau et figurent clairement sur le devis.</p></div>
+        <div class="faq-a" id="faq-r2" role="region" aria-labelledby="faq-q2"><p>J'interviens dans un rayon d'environ une heure de route autour de Concarneau : Brest, Landerneau, Carhaix-Plouguer, Pontivy et Vannes en sont les limites, avec Quimper, Bénodet, Lorient et Auray entre les deux. Les <a class="lien-texte" href="/menu#calc">frais de déplacement</a> sont calculés à 0,75 € au kilomètre parcouru au départ de Concarneau et figurent clairement sur le devis.</p></div>
       </div>
 
       <div class="faq-item">
@@ -1049,7 +1059,7 @@
           Proposez-vous des cours pour apprendre à faire des crêpes ?
           <span class="faq-icon" aria-hidden="true">+</span>
         </button></h3>
-        <div class="faq-a" id="faq-r4" role="region" aria-labelledby="faq-q4"><p>Oui. Je me déplace à domicile dans le Finistère et le Morbihan, en <a class="lien-texte" href="#cours-de-crepes">cours particulier ou collectif</a>, et même en couple : préparer les pâtes de blé noir et de froment, maîtriser les cuissons, sur votre billig ou sur la mienne. Le cours peut aussi s'offrir en cadeau.</p></div>
+        <div class="faq-a" id="faq-r4" role="region" aria-labelledby="faq-q4"><p>Oui. Je me déplace à domicile, dans un rayon d'environ une heure autour de Concarneau, en <a class="lien-texte" href="#cours-de-crepes">cours particulier ou collectif</a>, et même en couple : préparer les pâtes de blé noir et de froment, maîtriser les cuissons, sur votre billig ou sur la mienne. Le cours peut aussi s'offrir en cadeau.</p></div>
       </div>
     </div>
   </div>
@@ -1070,10 +1080,12 @@
       <nav class="footer-col" aria-label="Services">
         <h2 class="footer-titre">Services</h2>
         <ul>
-          <li><a href="#mariages">Mariages</a></li>
-          <li><a href="#anniversaires">Anniversaires</a></li>
-          <li><a href="#entreprises">Entreprises</a></li>
-          <li><a href="#cours-de-crepes">Cours de crêpes</a></li>
+          <li><a href="/food-truck-crepes-mariage">Mariages</a></li>
+          <li><a href="/lendemain-de-mariage">Lendemain de mariage</a></li>
+          <li><a href="/food-truck-anniversaire">Anniversaires</a></li>
+          <li><a href="/evenements">Tous les événements</a></li>
+          <li><a href="/traiteur-crepes-entreprise">Entreprises</a></li>
+          <li><a href="/#cours-de-crepes">Cours de crêpes</a></li>
         </ul>
       </nav>
       <nav class="footer-col" aria-label="À découvrir">
@@ -1098,7 +1110,7 @@
       </div>
       <div class="footer-col">
         <h2 class="footer-titre">Zone</h2>
-        <p class="footer-zone">Finistère<br>Morbihan</p>
+        <p class="footer-zone">Environ 1 h autour de Concarneau<br>De Brest à Vannes</p>
       </div>
     </div>
     <div class="footer-bottom">
@@ -1107,6 +1119,7 @@
         <a href="/mentions-legales">Mentions légales</a>
         <a href="/politique-de-confidentialite">Politique de confidentialité</a>
         <a href="https://share.google/anN87UgCsGuSDMUtO" target="_blank" rel="noopener">Fiche Google</a>
+        <a href="/en/" hreflang="en" lang="en">English</a>
       </div>
     </div>
     <p class="footer-credit">Site réalisé par <a href="https://acquisito.fr" target="_blank" rel="noopener">Acquisito</a></p>

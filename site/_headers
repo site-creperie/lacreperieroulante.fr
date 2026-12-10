@@ -7,3 +7,14 @@
 
 /assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Versions Markdown des pages (lecture par les moteurs IA) : texte UTF-8, hors index Google
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/en/llms.txt
+  Content-Type: text/plain; charset=utf-8

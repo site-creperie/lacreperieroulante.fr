@@ -1,6 +1,6 @@
 # La Crêperie Roulante, site internet
 
-Site vitrine de La Crêperie Roulante (Arnaud Moalic), food truck à crêpes en Finistère et Morbihan.
+Site vitrine de La Crêperie Roulante (Arnaud Moalic), food truck à crêpes autour de Concarneau, de Brest à Vannes.
 En ligne sur https://lacreperieroulante.fr
 
 Réalisation : Acquisito. Les comptes GitHub, Netlify et Umami de ce site appartiennent à La Crêperie Roulante.
@@ -29,7 +29,10 @@ site/
   images/                           chaque image en AVIF et WebP, en plusieurs largeurs
   videos/
   _headers                          en-têtes de sécurité et de cache (lu par Netlify)
-  robots.txt, sitemap.xml
+  robots.txt, sitemap.xml          sitemap.xml et llms.txt sont recalculés par outils/generer.py
+  evenements.html, food-truck-crepes-mariage.html, ...   pages générées depuis contenu/fr/
+  en/                               version anglaise, générée depuis contenu/en/
+  *.md                              versions Markdown des pages (moteurs IA)
 ```
 
 ## Règles à respecter
@@ -59,3 +62,36 @@ Les liens internes utilisent les adresses sans extension (`/menu`, `/mon-histoir
 - Chaque page a une seule adresse, sans `.html` : liens internes, balise canonical, sitemap et JSON-LD l'emploient tous.
 - `site/_redirects` renvoie en 301 les anciennes adresses `.html` (et `/index.html`) vers ces adresses.
 - `merci.html` garde son adresse : c'est la cible du formulaire de devis.
+
+## Pages de contenu (générées)
+
+Les pages d'événements, d'entreprises, de zones et la version anglaise s'écrivent en Markdown dans `contenu/` :
+
+```
+contenu/fr/<page>.md      pages françaises (en-tête YAML entre deux lignes ---, puis le texte)
+contenu/en/<page>.md      pages anglaises (/en/...)
+contenu/llms-fr.md        en-tête de site/llms.txt
+contenu/llms-en.md        en-tête de site/en/llms.txt
+outils/generer.py         fabrique les pages HTML, leurs versions .md, sitemap.xml et les deux llms.txt
+outils/verifier.py        contrôle liens internes, pages orphelines, sitemap, hreflang, JSON-LD et balises
+outils/serveur_local.py   serveur de test qui applique _redirects comme Netlify
+```
+
+Pour ajouter une page :
+
+1. Copier une page proche dans `contenu/fr/`, changer `adresse`, les textes et `liens` (pages liées affichées en bas).
+2. La rattacher : la citer dans `liens` d'au moins une page existante, et dans le texte de sa page mère. Aucune page ne doit rester orpheline.
+3. Lancer `python outils/generer.py` puis `python outils/verifier.py` (dépendances : `pip install markdown pyyaml pillow`).
+4. Tester avec `python outils/serveur_local.py site` (http://localhost:8791), puis ouvrir une pull request.
+
+Blocs utilisables dans le texte : `{{prix}}` (tableau des 4 formules, tarifs du site) et `{{image: nom-de-base | texte alternatif | légende}}` (image existante de `site/images`, en AVIF et WebP). Une section `## Questions fréquentes` (ou `## Frequently asked questions`) suivie de `### question` devient l'accordéon FAQ, balisé en FAQPage.
+
+Les pages faites à la main (accueil, menu, mon histoire, pages légales, merci) ne sont pas réécrites par le générateur : seules leurs versions `.md` et leurs entrées de sitemap viennent de `contenu/` (`gabarit: aucun`). Si leurs tarifs ou leurs textes changent, mettre aussi à jour `contenu/fr/accueil.md`, `menu.md` ou `mon-histoire.md`, et `FORMULES` dans `outils/generer.py`.
+
+## Versions Markdown et llms.txt
+
+Chaque page indexable a une version Markdown à la même adresse suivie de `.md` (`/menu.md`, `/index.md`, `/en/weddings.md`). Elles servent aux moteurs IA, sont listées dans `llms.txt` (français) et `en/llms.txt` (anglais), et sont exclues de l'index Google par `X-Robots-Tag: noindex` dans `_headers`.
+
+## Version anglaise
+
+Les pages anglaises sont sous `/en/`. Chaque paire de pages équivalentes porte des balises `hreflang` réciproques (fr, en, x-default vers le français) et le lien de langue du pied de page pointe vers la page équivalente.
