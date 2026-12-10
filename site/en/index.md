@@ -76,4 +76,4 @@ Yes, at your home in the area: private or group lessons, for couples too, and th
 
 La Crêperie Roulante · Arnaud Moalic, crêpe food truck and caterer in Concarneau (29900), Brittany, France, since 2013.  
 Phone: +33 6 14 36 03 27 · Email: lacreperieroulante@gmail.com  
-Web page: https://lacreperieroulante.fr/en/ · Updated: 2026-12-09
+Web page: https://lacreperieroulante.fr/en/ · Updated: 2026-12-10

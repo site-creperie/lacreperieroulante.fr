@@ -78,6 +78,36 @@
     });
   }
 
+  /* Listes déroulantes du menu (Événements, Zones) */
+  var groupes = $$('.nav-groupe');
+  var fermerGroupes = function (sauf) {
+    groupes.forEach(function (g) {
+      if (g === sauf) return;
+      g.classList.remove('ouvert');
+      var b = $('.nav-deroule', g);
+      if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  };
+  groupes.forEach(function (g) {
+    var b = $('.nav-deroule', g);
+    if (!b) return;
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var ouvert = !g.classList.contains('ouvert');
+      fermerGroupes(g);
+      g.classList.toggle('ouvert', ouvert);
+      b.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest || !e.target.closest('.nav-groupe')) fermerGroupes();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var ouvert = $('.nav-groupe.ouvert');
+    if (ouvert) { fermerGroupes(); var b = $('.nav-deroule', ouvert); if (b) b.focus(); }
+  });
+
   /* ---------------------------------------------------------------
      Apparitions : hero en cascade, sections au défilement
   --------------------------------------------------------------- */

@@ -86,8 +86,15 @@ UI = {
         "html_lang": "fr", "og_locale": "fr_FR", "in_language": "fr-FR",
         "skip": "Aller au contenu", "home": "Accueil", "home_url": "/",
         "brand_small": "Arnaud, traiteur breton", "brand_label": "Accueil, La Crêperie Roulante",
-        "nav": [("/evenements", "Événements"), ("/traiteur-crepes-entreprise", "Entreprises"),
-                ("/#avis", "Avis"), ("/#devis", "Votre projet"), ("/mon-histoire", "Mon histoire")],
+        "nav": [("Événements", "sm-evenements", [("/evenements", "Tous les événements"), ("/food-truck-crepes-mariage", "Mariage"),
+                                                  ("/lendemain-de-mariage", "Lendemain de mariage"), ("/food-truck-anniversaire", "Anniversaire"),
+                                                  ("/traiteur-crepes-entreprise", "Entreprises et séminaires")]),
+                ("Zones", "sm-zones", [("/food-truck-crepes-bretagne", "Toute la zone"), ("/food-truck-crepes-finistere", "Finistère"),
+                                       ("/food-truck-crepes-quimper", "Quimper"), ("/food-truck-crepes-brest", "Brest"),
+                                       ("/food-truck-crepes-morbihan", "Morbihan"), ("/food-truck-crepes-lorient", "Lorient"),
+                                       ("/food-truck-crepes-vannes", "Vannes")]),
+                ("/produits-bio-locaux", "Nos produits"), ("/#avis", "Avis"), ("/mon-histoire", "Mon histoire")],
+        "appel_flottant": "Appeler Arnaud", "appel_flottant_label": "Appeler Arnaud au 06 14 36 03 27",
         "nav_label": "Navigation principale", "menu_url": "/menu",
         "menu_btn": 'Menus <span class="nav-menu-suite">&amp; tarifs</span>',
         "call_label": "Appeler La Crêperie Roulante", "open_menu": "Ouvrir le menu",
@@ -102,6 +109,7 @@ UI = {
                                       ("/food-truck-anniversaire", "Anniversaires"), ("/evenements", "Tous les événements"),
                                       ("/traiteur-crepes-entreprise", "Entreprises"), ("/#cours-de-crepes", "Cours de crêpes")]),
             "decouvrir": ("À découvrir", [("/menu", "Menus et tarifs"), ("/menu#calc", "Estimer mon budget"),
+                                          ("/produits-bio-locaux", "Produits bio et locaux"), ("/food-truck-crepes-bretagne", "Zone d'intervention"),
                                           ("/mon-histoire", "Mon histoire"), ("/mon-histoire#campings", "Les campings partenaires"),
                                           ("/#devis", "Demander un devis")]),
             "contact": "Contact", "zone_titre": "Zone",
@@ -119,6 +127,7 @@ UI = {
         "brand_small": "Arnaud, Breton caterer", "brand_label": "Home, La Crêperie Roulante",
         "nav": [("/en/#services", "Services"), ("/en/weddings", "Weddings"), ("/en/#reviews", "Reviews"),
                 ("/en/#quote", "Your event"), ("/en/my-story", "My story")],
+        "appel_flottant": "Call Arnaud", "appel_flottant_label": "Call Arnaud on +33 6 14 36 03 27",
         "nav_label": "Main navigation", "menu_url": "/en/menu",
         "menu_btn": 'Menus <span class="nav-menu-suite">&amp; prices</span>',
         "call_label": "Call La Crêperie Roulante", "open_menu": "Open the menu",
@@ -347,12 +356,35 @@ def ariane(page, index):
     return f'<nav class="ariane" aria-label="{UI[lang]["ariane"]}"><ol>{"".join(li)}</ol></nav>'
 
 
+SVG_CHEVRON = '<svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>'
+
+
+def liens_nav(lang, adresse=None, actif=None):
+    """Liste du menu principal. Sert aux pages générées et, entre les marqueurs nav:debut et nav:fin, aux pages faites main."""
+    items = []
+    for entree in UI[lang]["nav"]:
+        if len(entree) == 3:
+            label, ident, sous = entree
+            dedans = any(h in (adresse, actif) for h, _ in sous)
+            sli = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if h == adresse else ""}>{t}</a></li>' for h, t in sous)
+            items.append(f'<li class="nav-groupe{" actif" if dedans else ""}"><button type="button" class="nav-deroule" aria-expanded="false" aria-controls="{ident}">{label}{SVG_CHEVRON}</button>'
+                         f'<ul class="sous-menu" id="{ident}">{sli}</ul></li>')
+        else:
+            href, label = entree
+            cur = ' aria-current="page"' if href in (adresse, actif) else ""
+            items.append(f'<li><a href="{href}"{cur}>{label}</a></li>')
+    return "<!-- nav:debut -->" + "".join(items) + "<!-- nav:fin -->"
+
+
+def appel_flottant(lang):
+    ui = UI[lang]
+    return (f'<!-- appel:debut --><a class="appel-flottant" href="tel:+33614360327" aria-label="{ui["appel_flottant_label"]}">'
+            f'{SVG_TEL}<span>{ui["appel_flottant"]}</span></a><!-- appel:fin -->')
+
+
 def nav(page):
     ui = UI[page["lang"]]
-    items = []
-    for href, label in ui["nav"]:
-        cur = ' aria-current="page"' if href == page["adresse"] or href == page.get("nav_actif") else ""
-        items.append(f'<li><a href="{href}"{cur}>{label}</a></li>')
+    items = [liens_nav(page["lang"], page["adresse"], page.get("nav_actif"))]
     return f'''<header class="nav" id="nav">
   <div class="nav-inner">
     <a href="{ui["home_url"]}" class="brand" aria-label="{ui["brand_label"]}">
@@ -573,6 +605,7 @@ def rendre_page(page, index):
 
 {footer(page)}
 
+{appel_flottant(page["lang"])}
 <div class="barre-appel">
   <a class="barre-appel-btn barre-appel-tel" href="tel:+33614360327">{SVG_TEL}{ui["barre_appel"]}</a>
   <a class="barre-appel-btn barre-appel-devis" href="{ui["cta_devis_url"]}">{ui["cta_devis"]}</a>
@@ -583,6 +616,22 @@ def rendre_page(page, index):
 </body>
 </html>
 '''
+
+
+def synchroniser_pages_main(pages):
+    """Recopie le menu et le bouton d'appel dans les pages faites main (entre leurs marqueurs)."""
+    for p in pages:
+        if p["gabarit"] != "aucun":
+            continue
+        f = fichier_html(p["adresse"])
+        if not f.exists():
+            continue
+        s = f.read_text(encoding="utf-8")
+        avant = s
+        s = re.sub(r"<!-- nav:debut -->.*?<!-- nav:fin -->", lambda m: liens_nav(p["lang"], p["adresse"], p.get("nav_actif")), s, flags=re.S)
+        s = re.sub(r"<!-- appel:debut -->.*?<!-- appel:fin -->", lambda m: appel_flottant(p["lang"]), s, flags=re.S)
+        if s != avant:
+            f.write_text(s, encoding="utf-8", newline="\n")
 
 
 # ---------------------------------------------------------------------------
@@ -683,6 +732,7 @@ def main():
             md = SITE / adresse_md(p["adresse"]).lstrip("/")
             md.parent.mkdir(parents=True, exist_ok=True)
             md.write_text(version_md(p), encoding="utf-8", newline="\n")
+    synchroniser_pages_main(pages)
     (SITE / "sitemap.xml").write_text(sitemap([p for p in pages if not p.get("hors_sitemap")]), encoding="utf-8", newline="\n")
     (SITE / "llms.txt").write_text(llms(pages, "fr"), encoding="utf-8", newline="\n")
     (SITE / "en").mkdir(exist_ok=True)

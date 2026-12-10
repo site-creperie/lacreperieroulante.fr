@@ -1310,3 +1310,63 @@ img.badge-sticker { height: auto; filter: drop-shadow(0 6px 12px rgba(26,26,26,0
   .page-chapo { font-size: 1.05rem; }
   .prose p, .prose li { font-size: 1.02rem; }
 }
+
+/* ---------------------------------------------------------------------
+   Menu principal : listes déroulantes Événements et Zones
+--------------------------------------------------------------------- */
+.nav-groupe { position: relative; }
+.nav-deroule {
+  display: inline-flex; align-items: center; gap: 6px; padding: 4px 0; white-space: nowrap;
+  font: inherit; font-size: 0.95rem; font-weight: 600; color: var(--ink-soft);
+  background: none; border: 0; cursor: pointer; transition: color 200ms ease;
+}
+.nav-deroule:hover, .nav-groupe.actif > .nav-deroule, .nav-groupe.ouvert > .nav-deroule { color: var(--terra-action); }
+.nav-deroule .chevron { transition: transform 200ms ease; }
+.nav-groupe.ouvert > .nav-deroule .chevron { transform: rotate(180deg); }
+.sous-menu { list-style: none; display: none; }
+.nav-groupe.ouvert > .sous-menu { display: block; }
+.sous-menu a::after { display: none; }
+@media (min-width: 901px) {
+  .sous-menu {
+    position: absolute; top: calc(100% + 14px); left: -14px; min-width: 240px; z-index: 60;
+    background: var(--cream); border: 1px solid var(--line); border-radius: 16px;
+    box-shadow: 0 14px 32px rgba(26,26,26,0.12); padding: 8px;
+  }
+  .sous-menu::before { content: ''; position: absolute; left: 0; right: 0; top: -16px; height: 16px; }
+  .sous-menu a { display: block; padding: 10px 14px; border-radius: 10px; }
+  .sous-menu a:hover, .sous-menu a[aria-current="page"] { background: var(--gold-soft); color: var(--terra-action); }
+}
+@media (min-width: 901px) and (hover: hover) {
+  .nav-groupe:hover > .sous-menu { display: block; }
+}
+@media (max-width: 900px) {
+  .nav-links { max-height: 100vh; max-height: 100dvh; overflow-y: auto; overscroll-behavior: contain; }
+  .nav-groupe { display: flex; flex-direction: column; align-items: center; }
+  .nav-deroule { font-size: 1.1rem; min-height: 44px; }
+  .sous-menu { margin-top: 4px; text-align: center; }
+  .sous-menu li { margin: 2px 0; }
+  .sous-menu a { display: inline-block; padding: 8px 12px; font-size: 1rem; font-weight: 600; }
+}
+
+/* Bouton d'appel flottant en bas à droite (au-dessus de 768 px ; en dessous, la barre d'appel prend le relais) */
+.appel-flottant { display: none; }
+@media (min-width: 769px) {
+  .appel-flottant {
+    position: fixed; right: 24px; bottom: 24px; z-index: 40;
+    display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 22px;
+    background: var(--terra-action); color: var(--white); border-radius: 999px;
+    font-weight: 700; font-size: 1rem; white-space: nowrap;
+    box-shadow: 0 10px 26px rgba(217,83,30,0.35);
+    transition: transform 200ms ease, background 200ms ease;
+  }
+  .appel-flottant:hover { transform: translateY(-2px); background: var(--ink); }
+  .appel-flottant:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .appel-flottant svg { width: 18px; height: 18px; }
+}
+@media print { .appel-flottant { display: none !important; } }
+.service-plus-centre { justify-content: center; }
+
+/* Menu mobile ouvert : le logo, le bouton Menus et le bouton de fermeture restent au-dessus du panneau */
+@media (max-width: 900px) {
+  .brand, .nav-actions, .hamburger { position: relative; z-index: 46; }
+}
