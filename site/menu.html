@@ -342,7 +342,9 @@
     <div class="calc-row">
       <label for="adults">Adultes : <span id="adultsVal">30</span></label>
       <div class="slider-wrap">
+        <button type="button" class="pas" data-cible="adults" data-pas="-1" aria-label="Un adulte de moins">−</button>
         <input type="range" id="adults" min="30" max="200" value="30" step="1">
+        <button type="button" class="pas" data-cible="adults" data-pas="1" aria-label="Un adulte de plus">+</button>
         <span class="slider-val" id="adultsValBig" aria-hidden="true">30</span>
       </div>
     </div>
@@ -350,7 +352,9 @@
     <div class="calc-row">
       <label for="kids">Enfants &lt; 12 ans : <span id="kidsVal">0</span></label>
       <div class="slider-wrap">
+        <button type="button" class="pas" data-cible="kids" data-pas="-1" aria-label="Un enfant de moins">−</button>
         <input type="range" id="kids" min="0" max="80" value="0" step="1">
+        <button type="button" class="pas" data-cible="kids" data-pas="1" aria-label="Un enfant de plus">+</button>
         <span class="slider-val" id="kidsValBig" aria-hidden="true">0</span>
       </div>
     </div>
@@ -379,6 +383,7 @@
           Guirlande lumineuse autour du barnum (+ 10 €)
         </label>
       </div>
+      <small class="calc-aide">Murs et guirlande : cochez d'abord le barnum.</small>
       <div class="calc-quantites">
         <div class="calc-quantite">
           <label for="optMange">Mange-debout (7 € pièce)</label>
@@ -396,12 +401,15 @@
           Housses sur les mange-debout (+ 2 € pièce)
         </label>
       </div>
+      <small class="calc-aide">Housses : choisissez d'abord au moins un mange-debout.</small>
     </div>
 
     <div class="calc-row calc-row-last">
       <label for="km">Trajet aller depuis Concarneau : <span id="kmVal">0</span> km</label>
       <div class="slider-wrap">
+        <button type="button" class="pas" data-cible="km" data-pas="-5" aria-label="5 km de moins">−</button>
         <input type="range" id="km" min="0" max="200" value="0" step="5">
+        <button type="button" class="pas" data-cible="km" data-pas="5" aria-label="5 km de plus">+</button>
         <span class="slider-val" id="kmValBig" aria-hidden="true">0 km</span>
       </div>
     </div>

@@ -78,6 +78,51 @@
     });
   }
 
+  /* Menu mobile : fermeture au tap en dehors, focus sur le premier lien à l'ouverture */
+  if (burger && liens) {
+    document.addEventListener('click', function (e) {
+      if (!liens.classList.contains('open')) return;
+      if (liens.contains(e.target) || burger.contains(e.target)) return;
+      liens.classList.remove('open'); burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', burger.getAttribute('aria-label') === 'Close the menu' ? 'Open the menu' : 'Ouvrir le menu');
+    });
+    burger.addEventListener('click', function () {
+      if (liens.classList.contains('open')) {
+        var premier = $('a, button', liens);
+        if (premier) setTimeout(function () { premier.focus({ preventScroll: true }); }, 360);
+      }
+    });
+  }
+
+  /* Calculateur : boutons − et +, et valeur lue par les lecteurs d'écran */
+  var unites = { adults: ['adulte', 'adultes'], kids: ['enfant', 'enfants'], km: ['km', 'km'] };
+  $$('.pas').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var input = document.getElementById(b.getAttribute('data-cible'));
+      if (!input) return;
+      var pas = parseFloat(b.getAttribute('data-pas'));
+      var v = Math.min(parseFloat(input.max), Math.max(parseFloat(input.min), parseFloat(input.value) + pas));
+      input.value = v;
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+  });
+  Object.keys(unites).forEach(function (id) {
+    var input = document.getElementById(id);
+    if (!input) return;
+    var maj = function () { var v = parseInt(input.value, 10); input.setAttribute('aria-valuetext', v + ' ' + unites[id][v > 1 ? 1 : 0]); };
+    input.addEventListener('input', maj); maj();
+  });
+
+  /* Barre d'appel masquée quand le formulaire de devis est à l'écran ou en cours de saisie */
+  var devis = document.getElementById('devis');
+  if (devis && 'IntersectionObserver' in window) {
+    var visible = false, saisie = false;
+    var majBarre = function () { document.body.classList.toggle('barre-cachee', visible || saisie); };
+    new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; majBarre(); }, { threshold: 0.15 }).observe(devis);
+    devis.addEventListener('focusin', function () { saisie = true; majBarre(); });
+    devis.addEventListener('focusout', function () { saisie = false; majBarre(); });
+  }
+
   /* Listes déroulantes du menu (Événements, Zones) */
   var groupes = $$('.nav-groupe');
   var fermerGroupes = function (sauf) {

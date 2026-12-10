@@ -237,6 +237,7 @@ def rendre_corps(page):
     h = md.convert(corps)
     h = h.replace("<table>", '<div class="tableau-defile"><table>').replace("</table>", "</table></div>")
     h = re.sub(r"<p>\{\{prix\}\}</p>", lambda m: tableau_prix(lang), h)
+    h = intitules_cellules(h, lang)
 
     def img(m):
         parts = [x.strip() for x in html.unescape(m.group(1)).split("|")]
@@ -342,6 +343,32 @@ def json_ld(page, faq, index):
 # ---------------------------------------------------------------------------
 # Gabarit HTML
 # ---------------------------------------------------------------------------
+
+def intitules_cellules(h, lang):
+    """Chaque cellule reçoit l'intitulé de sa colonne (data-label) : les tableaux s'affichent en cartes sur téléphone."""
+    region = "Tableau" if lang == "fr" else "Table"
+
+    def un_tableau(m):
+        t = m.group(0)
+        entetes = [re.sub(r"<[^>]+>", "", x).strip() for x in re.findall(r"<th[^>]*>(.*?)</th>", t.split("</thead>")[0], re.S)] if "</thead>" in t else []
+        if not entetes:
+            return t
+        corps = t.split("</thead>", 1)
+
+        def ligne(lm):
+            i = [0]
+
+            def cellule(cm):
+                lab = entetes[i[0]] if i[0] < len(entetes) else ""
+                i[0] += 1
+                lab = html.escape(html.unescape(lab or ""), quote=True)
+                return f'<{cm.group(1)}{cm.group(2)} data-label="{lab}">'
+            return re.sub(r"<(td|th)((?:\s[^>]*)?)>", cellule, lm.group(0))
+        corps[1] = re.sub(r"<tr[^>]*>.*?</tr>", ligne, corps[1], flags=re.S)
+        return "</thead>".join(corps)
+    h = re.sub(r"<table.*?</table>", un_tableau, h, flags=re.S)
+    return h.replace('<div class="tableau-defile">', f'<div class="tableau-defile" tabindex="0" role="region" aria-label="{region}">')
+
 
 def ariane(page, index):
     lang = page["lang"]
@@ -564,7 +591,7 @@ def rendre_page(page, index):
 <main id="contenu">
 <section class="story-hero page-hero">
   <div class="wrap">
-    {ariane(page, index)}
+    {ariane(page, index) if page["adresse"] != UI[page["lang"]]["home_url"] else ""}
     {eyebrow}
     <h1>{h1}</h1>
     {chapo}

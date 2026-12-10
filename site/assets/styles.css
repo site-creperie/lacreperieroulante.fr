@@ -1370,3 +1370,121 @@ img.badge-sticker { height: auto; filter: drop-shadow(0 6px 12px rgba(26,26,26,0
 @media (max-width: 900px) {
   .brand, .nav-actions, .hamburger { position: relative; z-index: 46; }
 }
+
+/* =====================================================================
+   Corrections de l'audit mobile (10/12/2026)
+===================================================================== */
+/* Menu mobile : liens de 44 px */
+@media (max-width: 900px) {
+  .hamburger { width: 44px; height: 44px; }
+  .hamburger span { left: 10px; right: 10px; }
+  .hamburger span:nth-child(1) { top: 15px; } .hamburger span:nth-child(2) { top: 21px; } .hamburger span:nth-child(3) { top: 27px; }
+  .hamburger.open span:nth-child(1), .hamburger.open span:nth-child(3) { top: 21px; }
+  .nav-links { gap: 6px; }
+  .nav-links > li > a { display: inline-block; padding: 10px 0; }
+  .nav-menu { min-height: 44px; }
+}
+
+/* Tableaux : en cartes empilées sous 600 px (chaque cellule porte son intitulé) */
+.tableau-defile:focus-visible { outline: 3px solid var(--terra-action); outline-offset: 3px; }
+@media (max-width: 600px) {
+  .prose table { min-width: 0; }
+  .prose table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .prose table, .prose tbody, .prose tr, .prose td, .prose th { display: block; width: 100%; }
+  .prose tbody tr { padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  .prose tbody tr:last-child { border-bottom: none; }
+  .prose tbody td, .prose tbody th { border: 0; padding: 3px 0; display: flex; justify-content: space-between; gap: 14px; text-align: right; }
+  .prose tbody td::before, .prose tbody th::before { content: attr(data-label); font-weight: 700; color: var(--ink); text-align: left; flex-shrink: 0; max-width: 48%; }
+  .prose tbody tr > :first-child { text-align: left; display: block; font-weight: 700; font-size: 1.02rem; padding-bottom: 6px; color: var(--ink); }
+  .prose tbody tr > :first-child::before { display: none; }
+  .prose tbody td:empty { display: none; }
+  .prose td:last-child { color: var(--ink); }
+  .tableau-prix td:nth-child(4) { display: block; text-align: left; color: var(--ink-soft); padding-top: 6px; }
+  .tableau-prix td:nth-child(4)::before { display: block; margin-bottom: 2px; }
+}
+
+/* Carrousel « La qualité » : flèches sur la ligne des points, plus sur les titres */
+@media (max-width: 600px) {
+  .commit-nav { top: auto; bottom: 6px; transform: none; width: 44px; height: 44px; }
+  .commit-nav:hover { transform: scale(1.05); }
+  .commit-prev { left: 10px; } .commit-next { right: 60px; }
+  .commit-pause { width: 44px; height: 44px; right: 10px; bottom: 6px; }
+  .commit-dots { bottom: 22px; }
+  .commit-dot::before { inset: -14px; }
+  .commit-slide-content { padding-bottom: 72px; }
+}
+
+/* Contrastes */
+.tab.active { background: var(--terra-action); border-color: var(--terra-action); }
+.tab .tab-price { opacity: 1; }
+.unlimited-pill { background: var(--terra-action); font-size: 0.85rem; }
+@media (max-width: 900px) {
+  .hero-fond::after {
+    background: linear-gradient(to bottom, rgba(20,14,10,0.84) 0%, rgba(20,14,10,0.55) 32%, rgba(20,14,10,0) 52%, rgba(20,14,10,0) 62%, rgba(20,14,10,0.72) 100%);
+  }
+  .hero h1 .hero-accroche { text-shadow: 0 1px 8px rgba(0,0,0,0.6); }
+}
+
+/* Calculateur : boutons − et + de 44 px, curseur plus gros */
+.pas { flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--terra-action); background: var(--white); color: var(--terra-action); font-size: 1.4rem; font-weight: 700; line-height: 1; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: background 200ms ease, color 200ms ease; }
+.pas:hover { background: var(--terra-action); color: var(--white); }
+.pas:focus-visible { outline: 3px solid var(--terra-action); outline-offset: 3px; }
+.slider-wrap { gap: 10px; }
+.slider-wrap input[type="range"]::-webkit-slider-thumb { width: 28px; height: 28px; }
+.slider-wrap input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; }
+.calc-option:has(input:disabled) { opacity: 0.7; }
+.calc-aide { display: block; font-size: 0.85rem; color: var(--ink-soft); margin: 6px 0 0 32px; }
+
+/* Avis sur téléphone : une colonne fixe, lisible, sans défilement automatique */
+@media (max-width: 600px) {
+  .temoignages-colonnes { display: block; height: auto; -webkit-mask-image: none; mask-image: none; }
+  .temoignage-col:nth-child(n+2) { display: none; }
+  .temoignage-col-inner { animation: none !important; }
+  .temoignage-col-inner > .tcard[aria-hidden="true"] { display: none; }
+  .tcard { padding: 20px 18px 16px; }
+  .tcard-quote { font-size: 1rem; line-height: 1.55; }
+  .tcard-name { font-size: 0.92rem; }
+  .tcard-context { font-size: 0.85rem; }
+  .temoignages .defile-pause, #avis .defile-pause { display: none; }
+}
+
+/* Cibles tactiles */
+.google-link { min-height: 44px; }
+.flambee-son { min-height: 44px; }
+.voir-photo summary { padding: 10px 0; display: inline-block; }
+.form-option { min-height: 44px; align-items: center; }
+.form-option input { width: 22px; height: 22px; }
+.footer-col a { display: inline-block; padding: 8px 0; }
+.footer-col li { margin-bottom: 2px; }
+.footer-bottom a { display: inline-block; padding: 10px 0; }
+.service-plus a { padding: 8px 0; }
+
+/* Textes trop petits */
+.tcard-context, .avis-maj { font-size: 0.8125rem; }
+p.footer-credit { font-size: 0.8125rem; opacity: 0.75; }
+.commit-badge { font-size: 0.8125rem; }
+
+/* Accueil sur téléphone : titre visible sans attendre le script, boutons remontés sous la photo */
+@media (max-width: 768px) {
+  .js .hero-anim, .js .hero-anim.visible { opacity: 1; transform: none; transition: none; }
+}
+@media (max-width: 900px) {
+  .hero > .hero-fond { height: calc(100svh - 200px); min-height: 480px; }
+  .hero-headline { min-height: calc(100svh - 200px); min-height: max(480px, calc(100svh - 200px)); padding-bottom: 28px; }
+  .hero-extras { padding-top: 18px; }
+}
+
+/* Pages de prestation : chapô aligné à gauche sur téléphone */
+@media (max-width: 600px) {
+  .page-chapo { text-align: left; font-size: 1rem; }
+  .page-hero-ctas { justify-content: flex-start; }
+}
+
+/* Bouton d'envoi du formulaire sur une ligne à 320 px */
+@media (max-width: 380px) { .btn-submit { font-size: 0.95rem; padding-left: 16px; padding-right: 16px; } }
+
+/* Barre d'appel masquée pendant la saisie du devis */
+@media (max-width: 768px) {
+  .barre-appel { transition: transform 250ms ease; }
+  body.barre-cachee .barre-appel { transform: translateY(110%); }
+}
