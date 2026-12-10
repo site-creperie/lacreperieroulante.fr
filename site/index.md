@@ -43,4 +43,4 @@ Une roulotte chez vous, et le repas devient l'animation. Galettes de blé noir e
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/ · Mise à jour : 2026-12-09
+Page web : https://lacreperieroulante.fr/ · Mise à jour : 2026-12-10

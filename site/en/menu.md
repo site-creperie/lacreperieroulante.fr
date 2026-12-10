@@ -57,4 +57,4 @@ The Complète menu for 30 adults, without options or travel, comes to €507. Fo
 
 La Crêperie Roulante · Arnaud Moalic, crêpe food truck and caterer in Concarneau (29900), Brittany, France, since 2013.  
 Phone: +33 6 14 36 03 27 · Email: lacreperieroulante@gmail.com  
-Web page: https://lacreperieroulante.fr/en/menu · Updated: 2026-12-09
+Web page: https://lacreperieroulante.fr/en/menu · Updated: 2026-12-10
