@@ -1533,3 +1533,22 @@ a.carte-ville:hover text, a.carte-ville:focus-visible text { fill: var(--terra-a
   .carte-nomdep { display: none; }
   .carte-listes { grid-template-columns: 1fr; }
 }
+
+/* Carte Google (accueil et pied de page) : dessin local, puis carte au clic */
+.zone-accueil { background: var(--cream); }
+.zone-accueil .section-head { margin-bottom: 2.2rem; }
+.zone-accueil-lien { text-align: center; margin-top: 1.4rem; }
+.carte-google { max-width: 1000px; margin: 0 auto; }
+.carte-google-cadre { position: relative; height: 440px; overflow: hidden; border-radius: var(--radius); background: #DDEAEE; }
+.carte-google-cadre img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.carte-google-cadre iframe { display: block; width: 100%; height: 100%; border: 0; }
+.carte-google-accord { position: absolute; inset: 0; margin: auto; width: min(400px, calc(100% - 32px)); height: max-content; padding: 20px; text-align: center; background: rgba(255,255,255,.95); border-radius: var(--radius); box-shadow: var(--shadow-card); }
+.carte-google-accord p { margin-top: 12px; font-size: .9rem; line-height: 1.5; color: var(--ink-soft); }
+.carte-google-accord a { color: var(--terra-action); text-decoration: underline; }
+.carte-google-lien { margin-top: 10px; text-align: center; font-size: .95rem; }
+.carte-google-lien a { display: inline-block; padding: 8px 0; text-decoration: underline; text-underline-offset: 3px; }
+.carte-google-pied { max-width: none; margin-bottom: 2rem; }
+.carte-google-pied .carte-google-cadre { height: 280px; }
+.carte-google-pied .carte-google-lien a { color: rgba(251,245,233,.8); }
+.carte-google-pied .carte-google-lien a:hover { color: var(--gold); }
+@media (max-width: 600px) { .carte-google-cadre { height: 380px; } .carte-google-pied .carte-google-cadre { height: 300px; } }
