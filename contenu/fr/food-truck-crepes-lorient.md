@@ -49,12 +49,16 @@ Le [calculateur de devis](/menu#calc) refait le calcul avec votre nombre d'invit
 
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
-| Quimperlé | 34 km | environ 30 min | 25,50 € |
+| [Quimperlé](/food-truck-crepes-quimperle-pont-aven) | 34 km | environ 30 min | 25,50 € |
 | [Lorient](/food-truck-crepes-lorient) | 55 km | environ 46 min | 41,25 € |
-| Lanester | 56 km | environ 45 min | 42,00 € |
-| Hennebont | 62 km | environ 50 min | 46,50 € |
+| [Lanester](/food-truck-crepes-hennebont-lanester) | 56 km | environ 45 min | 42,00 € |
+| [Hennebont](/food-truck-crepes-hennebont-lanester) | 62 km | environ 50 min | 46,50 € |
 
 Voir toute la zone : [Morbihan](/food-truck-crepes-morbihan) et [zone d'intervention](/food-truck-crepes-bretagne).
+
+## Pour les familles et les associations
+
+À Lorient, je ne viens pas que pour les entreprises. Je cuis aussi pour un [baptême](/traiteur-bapteme), un [anniversaire](/food-truck-anniversaire), un [mariage](/food-truck-crepes-mariage) ou une [kermesse](/food-truck-festival-kermesse).
 
 ## Questions fréquentes
 

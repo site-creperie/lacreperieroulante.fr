@@ -7,13 +7,17 @@ Depuis Concarneau, je traverse la Laïta pour cuire galettes et crêpes **à vol
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
 | [Lorient](https://lacreperieroulante.fr/food-truck-crepes-lorient) | 55 km | environ 46 min | 41,25 € |
-| Lanester | 56 km | environ 45 min | 42,00 € |
-| Hennebont | 62 km | environ 50 min | 46,50 € |
-| Auray | 87 km | environ 68 min | 65,25 € |
+| [Lanester](https://lacreperieroulante.fr/food-truck-crepes-hennebont-lanester) | 56 km | environ 45 min | 42,00 € |
+| [Hennebont](https://lacreperieroulante.fr/food-truck-crepes-hennebont-lanester) | 62 km | environ 50 min | 46,50 € |
+| [Auray](https://lacreperieroulante.fr/food-truck-crepes-auray) | 87 km | environ 68 min | 65,25 € |
 | [Vannes](https://lacreperieroulante.fr/food-truck-crepes-vannes) | 106 km | environ 79 min | 79,50 € |
-| Pontivy | 106 km | environ 83 min | 79,50 € |
+| [Pontivy](https://lacreperieroulante.fr/food-truck-crepes-pontivy) | 106 km | environ 83 min | 79,50 € |
 
-Pages détaillées : [Lorient](https://lacreperieroulante.fr/food-truck-crepes-lorient) et [Vannes](https://lacreperieroulante.fr/food-truck-crepes-vannes).
+Pages détaillées : [Lorient](https://lacreperieroulante.fr/food-truck-crepes-lorient), [Ploemeur et Guidel](https://lacreperieroulante.fr/food-truck-crepes-ploemeur-guidel), [Hennebont et Lanester](https://lacreperieroulante.fr/food-truck-crepes-hennebont-lanester), [Auray et Carnac](https://lacreperieroulante.fr/food-truck-crepes-auray), [Vannes](https://lacreperieroulante.fr/food-truck-crepes-vannes) et [Pontivy](https://lacreperieroulante.fr/food-truck-crepes-pontivy).
+
+## Pour quels événements
+
+[Mariages](https://lacreperieroulante.fr/food-truck-crepes-mariage), [lendemains de mariage](https://lacreperieroulante.fr/lendemain-de-mariage), [baptêmes](https://lacreperieroulante.fr/traiteur-bapteme), [communions](https://lacreperieroulante.fr/traiteur-communion), [anniversaires](https://lacreperieroulante.fr/food-truck-anniversaire), [fêtes de famille](https://lacreperieroulante.fr/fetes-de-famille), [kermesses et festivals](https://lacreperieroulante.fr/food-truck-festival-kermesse), [repas d'entreprise](https://lacreperieroulante.fr/traiteur-crepes-entreprise).
 
 ## Ce qui ne change pas avec la distance
 
@@ -48,4 +52,4 @@ Les formules à volonté commencent à 30 invités. Pour un plus petit groupe, a
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/food-truck-crepes-morbihan · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/food-truck-crepes-morbihan · Mise à jour : 2026-12-31

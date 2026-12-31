@@ -37,6 +37,10 @@ Si vous me réservez pour le repas de [mariage](https://lacreperieroulante.fr/fo
 
 ## Questions fréquentes
 
+### Où venez-vous pour un lendemain de mariage ?
+
+Dans toute ma zone, à une heure de route environ de Concarneau : [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant), [Auray et Carnac](https://lacreperieroulante.fr/food-truck-crepes-auray), et les autres communes du [Finistère](https://lacreperieroulante.fr/food-truck-crepes-finistere) et du [Morbihan](https://lacreperieroulante.fr/food-truck-crepes-morbihan).
+
 ### À quelle heure commencez-vous le brunch ?
 
 À l'heure qui vous arrange. J'arrive une heure avant le service pour m'installer, puis je cuis en continu tant que les invités ont faim. On fixe l'horaire ensemble au moment du devis.
@@ -53,4 +57,4 @@ Oui. Il me faut un emplacement d'environ 3 m × 3 m pour la roulotte et une pris
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/lendemain-de-mariage · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/lendemain-de-mariage · Mise à jour : 2026-12-31

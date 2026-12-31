@@ -12,6 +12,8 @@ Un déjeuner autour d'une roulotte ne ressemble pas à un plateau-repas. Les col
 ## Les occasions
 
 - **Séminaires** et journées d'équipe, sur votre site ou dans le lieu que vous avez loué.
+- **[Team building et atelier crêpes](https://lacreperieroulante.fr/team-building-atelier-crepes)**, quand l'équipe passe derrière la billig.
+- **[Salons et inaugurations](https://lacreperieroulante.fr/food-truck-salon-inauguration)**, pour retenir vos visiteurs.
 - **Portes ouvertes** et journées d'accueil de vos clients ou visiteurs.
 - **Pots de départ** et moments festifs de l'équipe.
 - **Déjeuners d'équipe** ou d'agence, dans la cour ou sur le parking.
@@ -55,10 +57,10 @@ Oui. Le devis, gratuit et envoyé sous 48 h, détaille la formule, le nombre de 
 
 ### Jusqu'où vous déplacez-vous ?
 
-Dans un rayon d'environ une heure de route autour de Concarneau : Quimper, Brest, Landerneau, Carhaix-Plouguer, Lorient, Pontivy, Vannes et tout le secteur entre. Le déplacement est facturé 0,75 € par kilomètre, trajet aller.
+Dans un rayon d'environ une heure de route autour de Concarneau : [Concarneau](https://lacreperieroulante.fr/creperie-ambulante-concarneau), [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper), [Douarnenez](https://lacreperieroulante.fr/food-truck-crepes-douarnenez), [Brest](https://lacreperieroulante.fr/food-truck-crepes-brest), [Lorient](https://lacreperieroulante.fr/food-truck-crepes-lorient), [Hennebont et Lanester](https://lacreperieroulante.fr/food-truck-crepes-hennebont-lanester), [Pontivy](https://lacreperieroulante.fr/food-truck-crepes-pontivy), [Vannes](https://lacreperieroulante.fr/food-truck-crepes-vannes) et tout le secteur entre. Le déplacement est facturé 0,75 € par kilomètre, trajet aller.
 
 ---
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/traiteur-crepes-entreprise · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/traiteur-crepes-entreprise · Mise à jour : 2026-12-31

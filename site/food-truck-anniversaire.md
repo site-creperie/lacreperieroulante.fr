@@ -35,9 +35,21 @@ Le tarif enfant s'applique aux moins de 12 ans. Pour un anniversaire d'enfant, l
 
 Ajoutez des mange-debout (7 € pièce) et des tabourets (2 € pièce) si vos invités restent debout. Le [calculateur de devis](https://lacreperieroulante.fr/menu#calc) refait le calcul avec vos chiffres.
 
+## Repas d'anniversaire d'enfant ou buffet d'adultes
+
+| Fête | Formule conseillée | L'idée |
+|---|---|---|
+| **Anniversaire d'enfant**, avec les familles | Complète, 10,90 € par enfant | Une galette, puis des crêpes au Nutella pour souffler les bougies |
+| **18 ou 20 ans** | Rennais, 20,90 € | La galette saucisse, qui se mange debout |
+| **40, 50 ou 60 ans** | Gourmand, 23,90 € | Un buffet qui se termine par une crêpe flambée |
+
+## Où je viens pour un anniversaire
+
+[Concarneau](https://lacreperieroulante.fr/creperie-ambulante-concarneau), [Rosporden](https://lacreperieroulante.fr/food-truck-crepes-rosporden), [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper), [Pont-l'Abbé](https://lacreperieroulante.fr/food-truck-crepes-pont-l-abbe), [Hennebont et Lanester](https://lacreperieroulante.fr/food-truck-crepes-hennebont-lanester), et toute ma zone en [Finistère](https://lacreperieroulante.fr/food-truck-crepes-finistere) et en [Morbihan](https://lacreperieroulante.fr/food-truck-crepes-morbihan).
+
 ## Baptêmes, communions et fêtes de famille
 
-La même formule fonctionne pour un **baptême**, une **communion** ou une **profession de foi**, une crémaillère, une cousinade, des noces d'or. Le repas de famille se prend au jardin ou dans la salle, sans que personne reste en cuisine. Je propose aussi un menu sans porc pour les familles qui le souhaitent. Voir tous les [événements](https://lacreperieroulante.fr/evenements) que j'accompagne.
+La même formule fonctionne pour un [baptême](https://lacreperieroulante.fr/traiteur-bapteme), une [communion ou une profession de foi](https://lacreperieroulante.fr/traiteur-communion), une crémaillère, une [cousinade ou des noces d'or](https://lacreperieroulante.fr/fetes-de-famille). Le repas de famille se prend au jardin ou dans la salle, sans que personne reste en cuisine. Je propose aussi un [menu sans porc](https://lacreperieroulante.fr/traiteur-bar-mitzvah) pour les familles qui le souhaitent. Voir tous les [événements](https://lacreperieroulante.fr/evenements) que j'accompagne.
 
 ## Questions fréquentes
 
@@ -57,4 +69,4 @@ Les formules commencent à 30 invités, enfants compris. Pour une plus petite f�
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/food-truck-anniversaire · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/food-truck-anniversaire · Mise à jour : 2026-12-31

@@ -19,33 +19,37 @@ liens: [/food-truck-crepes-finistere, /food-truck-crepes-morbihan, /evenements, 
 
 Concarneau est au centre de ma zone. Je vais jusqu'à Brest, Landerneau, Carhaix-Plouguer, Pontivy et Vannes. Les Côtes-d'Armor et le pays de Morlaix sont en dehors.
 
-- [Food truck crêpes en Finistère](/food-truck-crepes-finistere) : Quimper, Brest, Douarnenez, Quimperlé, Bénodet, Fouesnant, Landerneau, Carhaix-Plouguer.
-- [Food truck crêpes en Morbihan](/food-truck-crepes-morbihan) : Lorient, Hennebont, Auray, Vannes, Pontivy.
+- [Food truck crêpes en Finistère](/food-truck-crepes-finistere) : [Concarneau](/creperie-ambulante-concarneau), [Quimper](/food-truck-crepes-quimper), [Bénodet et Fouesnant](/food-truck-crepes-benodet-fouesnant), [Quimperlé et Pont-Aven](/food-truck-crepes-quimperle-pont-aven), [Douarnenez](/food-truck-crepes-douarnenez), [Brest](/food-truck-crepes-brest), [Landerneau](/food-truck-crepes-landerneau), [Carhaix-Plouguer](/food-truck-crepes-carhaix), [Rosporden](/food-truck-crepes-rosporden), [Pont-l'Abbé](/food-truck-crepes-pont-l-abbe).
+- [Food truck crêpes en Morbihan](/food-truck-crepes-morbihan) : [Lorient](/food-truck-crepes-lorient), [Ploemeur et Guidel](/food-truck-crepes-ploemeur-guidel), [Hennebont et Lanester](/food-truck-crepes-hennebont-lanester), [Auray et Carnac](/food-truck-crepes-auray), [Vannes](/food-truck-crepes-vannes), [Pontivy](/food-truck-crepes-pontivy).
 
 ## Distances et frais de déplacement
 
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
 | Trégunc | 7 km | environ 11 min | 5,25 € |
-| Fouesnant | 14 km | environ 21 min | 10,50 € |
-| Rosporden | 14 km | environ 19 min | 10,50 € |
-| Pont-Aven | 15 km | environ 21 min | 11,25 € |
-| Bénodet | 22 km | environ 31 min | 16,50 € |
+| [Fouesnant](/food-truck-crepes-benodet-fouesnant) | 14 km | environ 21 min | 10,50 € |
+| [Rosporden](/food-truck-crepes-rosporden) | 14 km | environ 19 min | 10,50 € |
+| [Pont-Aven](/food-truck-crepes-quimperle-pont-aven) | 15 km | environ 21 min | 11,25 € |
+| [Bénodet](/food-truck-crepes-benodet-fouesnant) | 22 km | environ 31 min | 16,50 € |
 | [Quimper](/food-truck-crepes-quimper) | 28 km | environ 26 min | 21,00 € |
-| Quimperlé | 34 km | environ 30 min | 25,50 € |
-| Douarnenez | 51 km | environ 48 min | 38,25 € |
+| [Quimperlé](/food-truck-crepes-quimperle-pont-aven) | 34 km | environ 30 min | 25,50 € |
+| [Douarnenez](/food-truck-crepes-douarnenez) | 51 km | environ 48 min | 38,25 € |
 | Châteaulin | 52 km | environ 42 min | 39,00 € |
 | [Lorient](/food-truck-crepes-lorient) | 55 km | environ 46 min | 41,25 € |
-| Lanester | 56 km | environ 45 min | 42,00 € |
-| Hennebont | 62 km | environ 50 min | 46,50 € |
-| Carhaix-Plouguer | 64 km | environ 68 min | 48,00 € |
-| Landerneau | 85 km | environ 68 min | 63,75 € |
-| Auray | 87 km | environ 68 min | 65,25 € |
+| [Lanester](/food-truck-crepes-hennebont-lanester) | 56 km | environ 45 min | 42,00 € |
+| [Hennebont](/food-truck-crepes-hennebont-lanester) | 62 km | environ 50 min | 46,50 € |
+| [Carhaix-Plouguer](/food-truck-crepes-carhaix) | 64 km | environ 68 min | 48,00 € |
+| [Landerneau](/food-truck-crepes-landerneau) | 85 km | environ 68 min | 63,75 € |
+| [Auray](/food-truck-crepes-auray) | 87 km | environ 68 min | 65,25 € |
 | [Brest](/food-truck-crepes-brest) | 92 km | environ 73 min | 69,00 € |
 | [Vannes](/food-truck-crepes-vannes) | 106 km | environ 79 min | 79,50 € |
-| Pontivy | 106 km | environ 83 min | 79,50 € |
+| [Pontivy](/food-truck-crepes-pontivy) | 106 km | environ 83 min | 79,50 € |
 
 Distances routières depuis le centre de Concarneau. Le montant exact dépend de l'adresse de votre réception et figure sur le devis.
+
+## Pour quels événements je me déplace
+
+[Mariages](/food-truck-crepes-mariage), [lendemains de mariage](/lendemain-de-mariage), [baptêmes](/traiteur-bapteme), [communions](/traiteur-communion), [anniversaires](/food-truck-anniversaire), [fêtes de famille](/fetes-de-famille), [kermesses et festivals](/food-truck-festival-kermesse), [repas d'entreprise](/traiteur-crepes-entreprise).
 
 ## Les mêmes formules partout
 

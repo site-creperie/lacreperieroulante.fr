@@ -38,12 +38,16 @@ Le [calculateur de devis](https://lacreperieroulante.fr/menu#calc) refait le cal
 
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
-| Fouesnant | 14 km | environ 21 min | 10,50 € |
-| Bénodet | 22 km | environ 31 min | 16,50 € |
+| [Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant) | 14 km | environ 21 min | 10,50 € |
+| [Bénodet](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant) | 22 km | environ 31 min | 16,50 € |
 | [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper) | 28 km | environ 26 min | 21,00 € |
-| Douarnenez | 51 km | environ 48 min | 38,25 € |
+| [Douarnenez](https://lacreperieroulante.fr/food-truck-crepes-douarnenez) | 51 km | environ 48 min | 38,25 € |
 
 Voir toute la zone : [Finistère](https://lacreperieroulante.fr/food-truck-crepes-finistere) et [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne).
+
+## À Quimper, pour quelles fêtes
+
+Le déplacement reste court, alors les demandes sont variées : un [repas de baptême](https://lacreperieroulante.fr/traiteur-bapteme), une [communion](https://lacreperieroulante.fr/traiteur-communion), un [mariage](https://lacreperieroulante.fr/food-truck-crepes-mariage), ou un [atelier crêpes entre collègues](https://lacreperieroulante.fr/team-building-atelier-crepes).
 
 ## Questions fréquentes
 
@@ -67,4 +71,4 @@ Les formules à volonté commencent à 30 invités. Pour un plus petit groupe, a
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/food-truck-crepes-quimper · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/food-truck-crepes-quimper · Mise à jour : 2026-12-31

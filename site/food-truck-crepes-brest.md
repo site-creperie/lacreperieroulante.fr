@@ -40,10 +40,14 @@ Le [calculateur de devis](https://lacreperieroulante.fr/menu#calc) refait le cal
 |---|---|---|---|
 | [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper) | 28 km | environ 26 min | 21,00 € |
 | Châteaulin | 52 km | environ 42 min | 39,00 € |
-| Landerneau | 85 km | environ 68 min | 63,75 € |
+| [Landerneau](https://lacreperieroulante.fr/food-truck-crepes-landerneau) | 85 km | environ 68 min | 63,75 € |
 | [Brest](https://lacreperieroulante.fr/food-truck-crepes-brest) | 92 km | environ 73 min | 69,00 € |
 
 Voir toute la zone : [Finistère](https://lacreperieroulante.fr/food-truck-crepes-finistere) et [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne).
+
+## Les événements qui valent la route jusqu'à Brest
+
+Un [mariage](https://lacreperieroulante.fr/food-truck-crepes-mariage), une [inauguration](https://lacreperieroulante.fr/food-truck-salon-inauguration), une grande [cousinade](https://lacreperieroulante.fr/fetes-de-famille) ou une [communion](https://lacreperieroulante.fr/traiteur-communion) à plusieurs familles : plus vous êtes nombreux, moins le déplacement pèse.
 
 ## Questions fréquentes
 
@@ -67,4 +71,4 @@ Les formules à volonté commencent à 30 invités. Pour un plus petit groupe, a
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/food-truck-crepes-brest · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/food-truck-crepes-brest · Mise à jour : 2026-12-31

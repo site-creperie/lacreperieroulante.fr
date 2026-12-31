@@ -16,7 +16,7 @@ liens: [/menu, /mon-histoire, /food-truck-crepes-mariage, /evenements]
 ---
 ## Mes producteurs, à quelques kilomètres de la roulotte
 
-Une bonne galette commence par une bonne farine et de bons œufs. Je les achète chez des producteurs que je connais, autour de Concarneau.
+Une bonne galette commence par une bonne farine et de bons œufs. Je les achète chez des producteurs que je connais, autour de [Concarneau](/creperie-ambulante-concarneau).
 
 | Produit | Producteur | Où |
 |---|---|---|

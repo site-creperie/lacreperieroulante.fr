@@ -28,6 +28,8 @@ Un déjeuner autour d'une roulotte ne ressemble pas à un plateau-repas. Les col
 ## Les occasions
 
 - **Séminaires** et journées d'équipe, sur votre site ou dans le lieu que vous avez loué.
+- **[Team building et atelier crêpes](/team-building-atelier-crepes)**, quand l'équipe passe derrière la billig.
+- **[Salons et inaugurations](/food-truck-salon-inauguration)**, pour retenir vos visiteurs.
 - **Portes ouvertes** et journées d'accueil de vos clients ou visiteurs.
 - **Pots de départ** et moments festifs de l'équipe.
 - **Déjeuners d'équipe** ou d'agence, dans la cour ou sur le parking.
@@ -68,4 +70,4 @@ Oui. Le devis, gratuit et envoyé sous 48 h, détaille la formule, le nombre de 
 
 ### Jusqu'où vous déplacez-vous ?
 
-Dans un rayon d'environ une heure de route autour de Concarneau : Quimper, Brest, Landerneau, Carhaix-Plouguer, Lorient, Pontivy, Vannes et tout le secteur entre. Le déplacement est facturé 0,75 € par kilomètre, trajet aller.
+Dans un rayon d'environ une heure de route autour de Concarneau : [Concarneau](/creperie-ambulante-concarneau), [Quimper](/food-truck-crepes-quimper), [Douarnenez](/food-truck-crepes-douarnenez), [Brest](/food-truck-crepes-brest), [Lorient](/food-truck-crepes-lorient), [Hennebont et Lanester](/food-truck-crepes-hennebont-lanester), [Pontivy](/food-truck-crepes-pontivy), [Vannes](/food-truck-crepes-vannes) et tout le secteur entre. Le déplacement est facturé 0,75 € par kilomètre, trajet aller.

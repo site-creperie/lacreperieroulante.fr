@@ -16,7 +16,7 @@ llms_groupe: Zones
 service:
   nom: Food truck crêpes et traiteur à Quimper
   type: Traiteur crêpes
-liens: [/food-truck-crepes-finistere, /food-truck-anniversaire, /food-truck-crepes-brest, /menu]
+liens: [/food-truck-crepes-benodet-fouesnant, /food-truck-crepes-douarnenez, /food-truck-anniversaire, /menu]
 ---
 ## Un crêpier à Quimper
 
@@ -49,12 +49,16 @@ Le [calculateur de devis](/menu#calc) refait le calcul avec votre nombre d'invit
 
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
-| Fouesnant | 14 km | environ 21 min | 10,50 € |
-| Bénodet | 22 km | environ 31 min | 16,50 € |
+| [Fouesnant](/food-truck-crepes-benodet-fouesnant) | 14 km | environ 21 min | 10,50 € |
+| [Bénodet](/food-truck-crepes-benodet-fouesnant) | 22 km | environ 31 min | 16,50 € |
 | [Quimper](/food-truck-crepes-quimper) | 28 km | environ 26 min | 21,00 € |
-| Douarnenez | 51 km | environ 48 min | 38,25 € |
+| [Douarnenez](/food-truck-crepes-douarnenez) | 51 km | environ 48 min | 38,25 € |
 
 Voir toute la zone : [Finistère](/food-truck-crepes-finistere) et [zone d'intervention](/food-truck-crepes-bretagne).
+
+## À Quimper, pour quelles fêtes
+
+Le déplacement reste court, alors les demandes sont variées : un [repas de baptême](/traiteur-bapteme), une [communion](/traiteur-communion), un [mariage](/food-truck-crepes-mariage), ou un [atelier crêpes entre collègues](/team-building-atelier-crepes).
 
 ## Questions fréquentes
 

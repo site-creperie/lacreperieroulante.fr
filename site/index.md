@@ -11,7 +11,7 @@ Une roulotte chez vous, et le repas devient l'animation. Galettes de blé noir e
 ## Prestations
 
 - **[Mariages et retours de noces](https://lacreperieroulante.fr/food-truck-crepes-mariage)** : repas principal, buffet animé ou [brunch du lendemain](https://lacreperieroulante.fr/lendemain-de-mariage), dès 30 invités.
-- **[Anniversaires et événements privés](https://lacreperieroulante.fr/food-truck-anniversaire)** : anniversaires, baptêmes, communions, fêtes de famille, concerts. Tous les types d'événements sur la page [Événements](https://lacreperieroulante.fr/evenements).
+- **[Anniversaires et événements privés](https://lacreperieroulante.fr/food-truck-anniversaire)** : anniversaires, [baptêmes](https://lacreperieroulante.fr/traiteur-bapteme), [communions](https://lacreperieroulante.fr/traiteur-communion), [fêtes de famille](https://lacreperieroulante.fr/fetes-de-famille), [festivals et kermesses](https://lacreperieroulante.fr/food-truck-festival-kermesse). Tous les types d'événements sur la page [Événements](https://lacreperieroulante.fr/evenements).
 - **[Entreprises](https://lacreperieroulante.fr/traiteur-crepes-entreprise)** : séminaires, pots de départ, portes ouvertes. Une crêperie ambulante dans votre cour, sans logistique côté entreprise.
 - **Cours de crêpes** à domicile, particuliers ou collectifs, en couple, ou en cadeau : pâtes de blé noir et de froment, cuissons, sur votre billig ou celle d'Arnaud.
 
@@ -43,4 +43,4 @@ Une roulotte chez vous, et le repas devient l'animation. Galettes de blé noir e
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/ · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/ · Mise à jour : 2026-12-31
