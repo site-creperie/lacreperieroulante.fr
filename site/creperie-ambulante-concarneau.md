@@ -11,7 +11,7 @@ Ma crêperie n'a pas de salle : elle a **des roues**. Depuis 2013, je pars de Co
 | Où | Chez vous ou dans votre lieu de réception | La Forêt-Fouesnant, Trégunc et Névez |
 | Comment | Sur [devis gratuit](https://lacreperieroulante.fr/#devis), sous 48 h | Renseignements par téléphone |
 
-Je n'ai pas de restaurant à Concarneau. Pour une galette à deux un soir d'hiver, il vous faudra une crêperie de la ville. Pour nourrir toute une fête, c'est à moi qu'il faut penser.
+Je n'ai pas de restaurant à Concarneau. Pour une galette à deux un soir d'hiver, il vous faudra une crêperie de la ville. Pour nourrir toute une fête, pensez au [crêpier à domicile](https://lacreperieroulante.fr/crepier-a-domicile).
 
 ## À domicile, à Concarneau et tout autour
 

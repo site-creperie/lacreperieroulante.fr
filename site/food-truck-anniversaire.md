@@ -1,4 +1,4 @@
-# Un crêpier à domicile pour votre anniversaire
+# Un food truck crêpes pour votre anniversaire
 
 Pour un anniversaire, je viens chez vous avec ma roulotte et je cuis **galettes et crêpes à volonté** devant vos invités, pendant que vous profitez de la fête. Dès 30 invités, de **16,90 € à 23,90 € par adulte** et dès **10,90 € par enfant** de moins de 12 ans, dans un rayon d'une heure autour de Concarneau.
 
@@ -55,7 +55,7 @@ La même formule fonctionne pour un [baptême](https://lacreperieroulante.fr/tra
 
 ### Faut-il un grand jardin ?
 
-Non. La roulotte demande environ 3 m × 3 m d'emplacement stable, et une prise de 16 ampères. Sans jardin, je m'installe à l'intérieur, sur tables.
+Non. La roulotte demande environ 3 m × 3 m d'emplacement stable, et une prise de 16 ampères. Sans jardin, je m'installe à l'intérieur, sur tables, comme le fait un [crêpier à domicile](https://lacreperieroulante.fr/crepier-a-domicile).
 
 ### Les enfants peuvent-ils regarder la cuisson ?
 

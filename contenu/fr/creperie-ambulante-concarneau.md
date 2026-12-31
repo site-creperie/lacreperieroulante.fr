@@ -27,7 +27,7 @@ liens: [/food-truck-crepes-benodet-fouesnant, /food-truck-crepes-quimperle-pont-
 | Où | Chez vous ou dans votre lieu de réception | La Forêt-Fouesnant, Trégunc et Névez |
 | Comment | Sur [devis gratuit](/#devis), sous 48 h | Renseignements par téléphone |
 
-Je n'ai pas de restaurant à Concarneau. Pour une galette à deux un soir d'hiver, il vous faudra une crêperie de la ville. Pour nourrir toute une fête, c'est à moi qu'il faut penser.
+Je n'ai pas de restaurant à Concarneau. Pour une galette à deux un soir d'hiver, il vous faudra une crêperie de la ville. Pour nourrir toute une fête, pensez au [crêpier à domicile](/crepier-a-domicile).
 
 ## À domicile, à Concarneau et tout autour
 

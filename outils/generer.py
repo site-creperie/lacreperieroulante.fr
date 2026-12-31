@@ -88,6 +88,8 @@ UI = {
         "brand_small": "Arnaud, traiteur breton", "brand_label": "Accueil, La Crêperie Roulante",
         "nav": [("Événements", "sm-evenements", [
                     ("/evenements", "Tous les événements"),
+                    ("/traiteur-crepes", "Traiteur crêpes"),
+                    ("/crepier-a-domicile", "Crêpier à domicile"),
                     ("/food-truck-crepes-mariage", "Mariage"),
                     ("/lendemain-de-mariage", "Lendemain de mariage"),
                     ("/traiteur-bapteme", "Baptême"),
@@ -101,7 +103,7 @@ UI = {
                     ("/food-truck-salon-inauguration", "Salons et inaugurations"),
                 ]),
                 ("Zones", "sm-zones", [
-                    ("/food-truck-crepes-bretagne", "Toute la zone"),
+                    ("/food-truck-crepes-bretagne", "Carte des villes"),
                     ("/food-truck-crepes-finistere", "Finistère"),
                     ("/creperie-ambulante-concarneau", "Concarneau"),
                     ("/food-truck-crepes-rosporden", "Rosporden"),
@@ -134,6 +136,8 @@ UI = {
         "liens_eyebrow": "À lire aussi",
         "footer": {
             "services": ("Services", [
+                ("/traiteur-crepes", "Traiteur crêpes"),
+                ("/crepier-a-domicile", "Crêpier à domicile"),
                 ("/food-truck-crepes-mariage", "Mariages"),
                 ("/lendemain-de-mariage", "Lendemain de mariage"),
                 ("/traiteur-bapteme", "Baptêmes"),
@@ -147,7 +151,7 @@ UI = {
                 ("/#cours-de-crepes", "Cours de crêpes"),
             ]),
             "decouvrir": ("À découvrir", [("/menu", "Menus et tarifs"), ("/menu#calc", "Estimer mon budget"),
-                                          ("/produits-bio-locaux", "Produits bio et locaux"), ("/food-truck-crepes-bretagne", "Zone d'intervention"),
+                                          ("/produits-bio-locaux", "Produits bio et locaux"), ("/food-truck-crepes-bretagne", "Carte des villes desservies"),
                                           ("/mon-histoire", "Mon histoire"), ("/mon-histoire#campings", "Les campings partenaires"),
                                           ("/#devis", "Demander un devis")]),
             "contact": "Contact", "zone_titre": "Zone",
@@ -233,6 +237,7 @@ def picture(base, alt, sizes, eager=False, classe=""):
 # ---------------------------------------------------------------------------
 # Corps : Markdown -> HTML, avec blocs maison
 #   {{image: base | texte alternatif | légende}}
+#   {{carte}} liste des pages villes ; visuel: carte (en-tête) remplace la photo par contenu/carte-zones.svg
 #   {{prix}}  tableau des 4 formules, repris des tarifs du site
 #   ## Questions fréquentes / ## Frequently asked questions -> accordéon + FAQPage
 # ---------------------------------------------------------------------------
@@ -260,6 +265,33 @@ def tableau_prix(lang):
     return f'<div class="tableau-defile"><table class="tableau-prix"><thead>{tete}</thead><tbody>{lignes}</tbody></table></div>{lien}'
 
 
+def villes_par_departement():
+    """Pages villes du menu Zones, rangées par département."""
+    zones = next(e[2] for e in UI["fr"]["nav"] if len(e) == 3 and e[1] == "sm-zones")
+    groupes = []
+    for h, t in zones:
+        if t in ("Finistère", "Morbihan"):
+            groupes.append((h, t, []))
+        elif groupes:
+            groupes[-1][2].append((h, t))
+    return groupes
+
+
+def carte_villes():
+    svg = (CONTENU / "carte-zones.svg").read_text(encoding="utf-8").strip()
+    listes = "".join(
+        f'<div class="carte-groupe"><h3><a class="lien-texte" href="{h}">{t}</a></h3><ul>'
+        + "".join(f'<li><a href="{a}">{n}</a></li>' for a, n in villes) + "</ul></div>"
+        for h, t, villes in villes_par_departement())
+    return (f'<figure class="carte-villes">{svg}<figcaption>Zone approximative : environ une heure de route autour de Concarneau. '
+            f'Touchez une ville pour ouvrir sa page. Contours : IGN.</figcaption></figure>'), f'<div class="carte-listes">{listes}</div>'
+
+
+def carte_villes_md():
+    return "\n".join(f"- [{t}]({h}) : " + ", ".join(f"[{n}]({a})" for a, n in villes) + "."
+                     for h, t, villes in villes_par_departement())
+
+
 def rendre_corps(page):
     corps = page["corps"]
     lang = page["lang"]
@@ -275,6 +307,7 @@ def rendre_corps(page):
     h = md.convert(corps)
     h = h.replace("<table>", '<div class="tableau-defile"><table>').replace("</table>", "</table></div>")
     h = re.sub(r"<p>\{\{prix\}\}</p>", lambda m: tableau_prix(lang), h)
+    h = re.sub(r"<p>\{\{carte\}\}</p>", lambda m: carte_villes()[1], h)
     h = intitules_cellules(h, lang)
 
     def img(m):
@@ -546,6 +579,9 @@ def head(page, ld):
                       f'<link rel="alternate" hreflang="x-default" href="{url(fr)}">\n')
     ws = largeurs(img)
     pre = ", ".join(f"/images/{img}-{x}.avif {x}w" for x in ws)
+    preload_img = "" if page.get("visuel") == "carte" else (
+        f'<link rel="preload" as="image" type="image/avif" href="/images/{img}-{ws[-1]}.avif" imagesrcset="{pre}" '
+        f'imagesizes="(max-width: 900px) calc(100vw - 48px), 1000px" fetchpriority="high">\n')
     return f'''<!DOCTYPE html>
 <html lang="{ui["html_lang"]}">
 <head>
@@ -574,8 +610,7 @@ def head(page, ld):
 <meta name="twitter:image" content="{DOMAINE}/images/{og}">
 
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-romain-var.woff2" crossorigin>
-<link rel="preload" as="image" type="image/avif" href="/images/{img}-{ws[-1]}.avif" imagesrcset="{pre}" imagesizes="(max-width: 900px) calc(100vw - 48px), 1000px" fetchpriority="high">
-<link rel="stylesheet" href="/assets/styles.css">
+{preload_img}<link rel="stylesheet" href="/assets/styles.css">
 <script>document.documentElement.className += ' js';</script>
 <script type="speculationrules">
 {{
@@ -618,6 +653,7 @@ def rendre_page(page, index):
     eyebrow = f'<span class="eyebrow">{html.escape(page["eyebrow"])}</span>' if page.get("eyebrow") else ""
     chapo = markdown.markdown(page["chapo"]).replace("<p>", '<p class="page-chapo">', 1) if page.get("chapo") else ""
     image = page.get("image", "roulotte-arnaud-au-comptoir")
+    carte = page.get("visuel") == "carte"
     hero_img = picture(image, page.get("image_alt", ""), "(max-width: 900px) calc(100vw - 48px), 1000px", eager=True)
     return f'''{head(page, ld)}
 <body class="p-contenu">
@@ -641,7 +677,7 @@ def rendre_page(page, index):
 </section>
 
 <div class="wrap page-hero-image">
-  <figure class="page-hero-figure">{hero_img}</figure>
+  {carte_villes()[0] if carte else f'<figure class="page-hero-figure">{hero_img}</figure>'}
 </div>
 
 <section class="page-contenu">
@@ -713,6 +749,7 @@ def version_md(page):
             t = "| All-you-can-eat menu | Adult | Child (under 12) | What it includes |\n|---|---|---|---|\n"
         t += "".join(f"| {n} | {a} | {e} | {d} |\n" for n, a, e, d in FORMULES[lang])
         corps = corps.replace("{{prix}}", t.strip())
+    corps = corps.replace("{{carte}}", carte_villes_md())
     corps = re.sub(r"\{\{image:.*?\}\}\n?", "", corps)
     corps = re.sub(r"\]\((/[^)]*)\)", lambda m: "](" + DOMAINE + m.group(1) + ")", corps)
     corps = re.sub(r"\n{3,}", "\n\n", corps)
