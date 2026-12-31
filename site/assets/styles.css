@@ -1500,3 +1500,4 @@ p.footer-credit { font-size: 0.8125rem; opacity: 0.75; }
   .sous-menu-large li { break-inside: avoid; }
   .sous-menu-large a { white-space: normal; font-size: 0.95rem; }
 }
+#sm-zones a[href$="-bretagne"], #sm-zones a[href$="-finistere"], #sm-zones a[href$="-morbihan"], #sm-evenements a[href="/evenements"] { font-weight: 800; color: var(--ink); }
