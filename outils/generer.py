@@ -88,6 +88,8 @@ UI = {
         "brand_small": "Arnaud, traiteur breton", "brand_label": "Accueil, La Crêperie Roulante",
         "nav": [("Événements", "sm-evenements", [
                     ("/evenements", "Tous les événements"),
+                    ("/traiteur-crepes", "Traiteur crêpes"),
+                    ("/crepier-a-domicile", "Crêpier à domicile"),
                     ("/food-truck-crepes-mariage", "Mariage"),
                     ("/lendemain-de-mariage", "Lendemain de mariage"),
                     ("/traiteur-bapteme", "Baptême"),
@@ -134,6 +136,8 @@ UI = {
         "liens_eyebrow": "À lire aussi",
         "footer": {
             "services": ("Services", [
+                ("/traiteur-crepes", "Traiteur crêpes"),
+                ("/crepier-a-domicile", "Crêpier à domicile"),
                 ("/food-truck-crepes-mariage", "Mariages"),
                 ("/lendemain-de-mariage", "Lendemain de mariage"),
                 ("/traiteur-bapteme", "Baptêmes"),

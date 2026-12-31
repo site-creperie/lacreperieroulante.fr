@@ -8,6 +8,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/"/>
   </url>
   <url>
+    <loc>https://lacreperieroulante.fr/crepier-a-domicile</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://lacreperieroulante.fr/evenements</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.9</priority>
@@ -25,6 +30,11 @@
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/menu"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/menu"/>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/traiteur-crepes</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lacreperieroulante.fr/en/</loc>

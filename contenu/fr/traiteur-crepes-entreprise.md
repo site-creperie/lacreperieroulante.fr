@@ -16,7 +16,7 @@ llms_groupe: Entreprises
 service:
   nom: Traiteur crêpes et food truck pour entreprises
   type: Traiteur d'entreprise
-liens: [/evenements, /menu, /mon-histoire]
+liens: [/traiteur-crepes, /evenements, /menu, /mon-histoire]
 ---
 ## Une animation autant qu'un repas
 

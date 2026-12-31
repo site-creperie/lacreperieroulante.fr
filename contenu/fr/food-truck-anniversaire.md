@@ -1,10 +1,10 @@
 ---
 adresse: /food-truck-anniversaire
-titre: Food truck anniversaire : crêpier traiteur à domicile | La Crêperie Roulante
-description: Un crêpier à domicile pour votre anniversaire : galettes et crêpes à volonté cuites devant vos invités, dès 30 personnes, tarif enfant dès 10,90 €. Autour de Concarneau.
+titre: Food truck anniversaire : crêpes à volonté, prix, menus | La Crêperie Roulante
+description: Un food truck crêpes pour votre anniversaire : galettes et crêpes à volonté cuites devant vos invités, dès 30 personnes, tarif enfant dès 10,90 €. Autour de Concarneau.
 titre_court: Anniversaire
-resume: l'anniversaire avec un crêpier à domicile, du goûter d'enfants à la fête des 50 ans, avec un exemple de budget adultes et enfants.
-h1: Un crêpier à domicile pour votre anniversaire
+resume: l'anniversaire avec un food truck crêpes, du goûter d'enfants à la fête des 50 ans, avec un exemple de budget adultes et enfants.
+h1: Un food truck crêpes pour votre anniversaire
 h1_accent: votre anniversaire
 eyebrow: Anniversaires et fêtes privées
 chapo: "Pour un anniversaire, je viens chez vous avec ma roulotte et je cuis **galettes et crêpes à volonté** devant vos invités, pendant que vous profitez de la fête. Dès 30 invités, de **16,90 € à 23,90 € par adulte** et dès **10,90 € par enfant** de moins de 12 ans, dans un rayon d'une heure autour de Concarneau."
@@ -14,9 +14,9 @@ priorite: 0.8
 parent: /evenements
 llms_groupe: Événements
 service:
-  nom: Food truck crêpes et crêpier à domicile pour anniversaire
+  nom: Food truck crêpes pour anniversaire
   type: Traiteur anniversaire
-liens: [/evenements, /food-truck-crepes-mariage, /menu, /mon-histoire]
+liens: [/evenements, /crepier-a-domicile, /food-truck-crepes-mariage, /menu, /mon-histoire]
 ---
 ## Une fête où le repas se fait tout seul
 
@@ -68,7 +68,7 @@ La même formule fonctionne pour un [baptême](/traiteur-bapteme), une [communio
 
 ### Faut-il un grand jardin ?
 
-Non. La roulotte demande environ 3 m × 3 m d'emplacement stable, et une prise de 16 ampères. Sans jardin, je m'installe à l'intérieur, sur tables.
+Non. La roulotte demande environ 3 m × 3 m d'emplacement stable, et une prise de 16 ampères. Sans jardin, je m'installe à l'intérieur, sur tables, comme le fait un [crêpier à domicile](/crepier-a-domicile).
 
 ### Les enfants peuvent-ils regarder la cuisson ?
 
