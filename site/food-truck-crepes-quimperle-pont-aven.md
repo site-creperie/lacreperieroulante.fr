@@ -54,6 +54,10 @@ Baptême, mariage, cousinade, pot de départ : la page [événements](https://la
 
 De début juillet à fin août, je suis à **Névez** deux jours par semaine : le mercredi au camping Les Vieux Vergers, le jeudi au camping L'Océan. Appelez-moi avant de venir, au 06 14 36 03 27.
 
+## Une fête au bord de l'Aven ou de la Laïta
+
+Pour un [mariage](https://lacreperieroulante.fr/food-truck-crepes-mariage), un [anniversaire](https://lacreperieroulante.fr/food-truck-anniversaire), un [baptême](https://lacreperieroulante.fr/traiteur-bapteme) ou la [fête de votre village](https://lacreperieroulante.fr/food-truck-festival-kermesse), le principe est le même : une roulotte, une billig, et des galettes à volonté.
+
 ## Questions fréquentes
 
 ### Jusqu'où venez-vous autour de Quimperlé ?

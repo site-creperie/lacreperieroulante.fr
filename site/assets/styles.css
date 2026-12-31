@@ -1488,3 +1488,15 @@ p.footer-credit { font-size: 0.8125rem; opacity: 0.75; }
   .barre-appel { transition: transform 250ms ease; }
   body.barre-cachee .barre-appel { transform: translateY(110%); }
 }
+
+/* Menus déroulants longs : deux colonnes */
+@media (min-width: 901px) {
+  .nav-groupe.ouvert > .sous-menu-large, .nav-groupe:hover > .sous-menu-large { display: block; columns: 2; column-gap: 8px; min-width: 460px; }
+  .sous-menu-large li { break-inside: avoid; }
+  .sous-menu-large a { padding: 8px 12px; }
+}
+@media (max-width: 900px) {
+  .nav-groupe.ouvert > .sous-menu-large { columns: 2; column-gap: 8px; width: 100%; }
+  .sous-menu-large li { break-inside: avoid; }
+  .sous-menu-large a { white-space: normal; font-size: 0.95rem; }
+}

@@ -34,6 +34,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/"/>
   </url>
   <url>
+    <loc>https://lacreperieroulante.fr/fetes-de-famille</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://lacreperieroulante.fr/food-truck-anniversaire</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
@@ -44,7 +49,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://lacreperieroulante.fr/food-truck-festival-kermesse</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://lacreperieroulante.fr/lendemain-de-mariage</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/traiteur-bapteme</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/traiteur-communion</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
   </url>
@@ -73,12 +93,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/weddings"/>
   </url>
   <url>
+    <loc>https://lacreperieroulante.fr/food-truck-crepes-auray</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lacreperieroulante.fr/food-truck-crepes-brest</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/food-truck-crepes-carhaix</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
@@ -93,12 +123,37 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lacreperieroulante.fr/food-truck-crepes-hennebont-lanester</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/food-truck-crepes-landerneau</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lacreperieroulante.fr/food-truck-crepes-lorient</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lacreperieroulante.fr/food-truck-crepes-morbihan</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/food-truck-crepes-ploemeur-guidel</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/food-truck-crepes-pont-l-abbe</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/food-truck-crepes-pontivy</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
@@ -113,7 +168,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lacreperieroulante.fr/food-truck-crepes-rosporden</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lacreperieroulante.fr/food-truck-crepes-vannes</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/food-truck-salon-inauguration</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
@@ -130,11 +195,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lacreperieroulante.fr/team-building-atelier-crepes</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lacreperieroulante.fr/en/my-story</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://lacreperieroulante.fr/mon-histoire"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lacreperieroulante.fr/en/my-story"/>
+  </url>
+  <url>
+    <loc>https://lacreperieroulante.fr/traiteur-bar-mitzvah</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lacreperieroulante.fr/mentions-legales</loc>

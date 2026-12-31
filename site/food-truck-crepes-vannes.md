@@ -39,11 +39,15 @@ Le [calculateur de devis](https://lacreperieroulante.fr/menu#calc) refait le cal
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
 | [Lorient](https://lacreperieroulante.fr/food-truck-crepes-lorient) | 55 km | environ 46 min | 41,25 € |
-| Auray | 87 km | environ 68 min | 65,25 € |
-| Pontivy | 106 km | environ 83 min | 79,50 € |
+| [Auray](https://lacreperieroulante.fr/food-truck-crepes-auray) | 87 km | environ 68 min | 65,25 € |
+| [Pontivy](https://lacreperieroulante.fr/food-truck-crepes-pontivy) | 106 km | environ 83 min | 79,50 € |
 | [Vannes](https://lacreperieroulante.fr/food-truck-crepes-vannes) | 106 km | environ 79 min | 79,50 € |
 
 Voir toute la zone : [Morbihan](https://lacreperieroulante.fr/food-truck-crepes-morbihan) et [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne).
+
+## Autres fêtes autour de Vannes
+
+Je viens aussi pour un [brunch de lendemain de mariage](https://lacreperieroulante.fr/lendemain-de-mariage), une [réunion de famille](https://lacreperieroulante.fr/fetes-de-famille), une [communion](https://lacreperieroulante.fr/traiteur-communion) ou un [salon professionnel](https://lacreperieroulante.fr/food-truck-salon-inauguration).
 
 ## Questions fréquentes
 

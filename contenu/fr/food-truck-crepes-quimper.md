@@ -56,6 +56,10 @@ Le [calculateur de devis](/menu#calc) refait le calcul avec votre nombre d'invit
 
 Voir toute la zone : [Finistère](/food-truck-crepes-finistere) et [zone d'intervention](/food-truck-crepes-bretagne).
 
+## À Quimper, pour quelles fêtes
+
+Le déplacement reste court, alors les demandes sont variées : un [repas de baptême](/traiteur-bapteme), une [communion](/traiteur-communion), un [mariage](/food-truck-crepes-mariage), ou un [atelier crêpes entre collègues](/team-building-atelier-crepes).
+
 ## Questions fréquentes
 
 ### Venez-vous dans les salles de réception autour de Quimper ?

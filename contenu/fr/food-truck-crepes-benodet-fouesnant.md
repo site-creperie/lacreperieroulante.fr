@@ -64,6 +64,10 @@ Soit 1 640,50 € pour 60 personnes. Le menu Gourmand se termine par une crêpe 
 
 De début juillet à fin août, je suis **chaque lundi au camping de Kerleven**, à La Forêt-Fouesnant. Appelez-moi avant de venir, au 06 14 36 03 27. Le programme des autres jours est sur la page [crêperie ambulante à Concarneau](/creperie-ambulante-concarneau).
 
+## Baptêmes, communions et cousinades près des plages
+
+Les maisons de famille se remplissent au printemps et l'été. Trois pages vous aident à préparer la fête : [baptême](/traiteur-bapteme), [communion](/traiteur-communion) et [cousinade](/fetes-de-famille).
+
 ## Questions fréquentes
 
 ### Combien coûte votre déplacement à Bénodet ou Fouesnant ?

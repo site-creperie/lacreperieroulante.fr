@@ -1,6 +1,6 @@
 ---
 adresse: /food-truck-crepes-mariage
-titre: Food truck crêpes pour mariage en Finistère et Morbihan | La Crêperie Roulante
+titre: Food truck mariage en Bretagne : prix, menus, exemples | La Crêperie Roulante
 description: Traiteur crêpes pour votre mariage : galettes et crêpes à volonté cuites devant vos invités, dès 30 personnes, de 16,90 € à 23,90 €/pers. Exemple de budget pour 80 invités.
 titre_court: Mariage
 resume: le repas de mariage en food truck crêpes, avec un exemple de budget pour 80 invités, le déroulé du jour J et les questions des mariés.
@@ -48,6 +48,23 @@ Prenons 80 adultes, le menu Forestier, la vaisselle, le barnum avec ses murs et 
 
 Avec le menu Gourmand, le même mariage revient à 2 164,50 €. Vous pouvez refaire le calcul avec vos chiffres sur le [calculateur de devis](/menu#calc), puis me demander un devis précis.
 
+## Prix d'un food truck pour un mariage, selon le nombre d'invités
+
+Voici ce que coûte le repas seul, à volonté, au tarif adulte. Ajoutez la vaisselle (2 € par personne) et le déplacement (0,75 € par kilomètre, trajet aller).
+
+| Invités | Menu Forestier | Menu Gourmand |
+|---|---|---|
+| 50 | 995,00 € | 1 195,00 € |
+| 80 | 1 592,00 € | 1 912,00 € |
+| 100 | 1 990,00 € | 2 390,00 € |
+| 150 | 2 985,00 € | 3 585,00 € |
+
+## Un repas de mariage original, ou un buffet qui s'anime
+
+- **En repas principal**, la roulotte remplace le service à table : galettes en plat, crêpes en dessert.
+- **En buffet**, elle complète votre traiteur, au vin d'honneur ou en fin de soirée si les horaires le permettent.
+- **Le lendemain**, elle devient le [brunch du retour de noces](/lendemain-de-mariage).
+
 ## Le déroulé du jour J
 
 {{image: arnaud-moalic-cuisson-galette | Arnaud Moalic étale une galette sur la billig, devant les invités | La pâte s'étale à la minute, rien n'est préparé à l'avance}}
@@ -71,7 +88,7 @@ Oui, pour le repas principal comme pour un buffet animé : galettes salées en p
 
 ### Où intervenez-vous pour les mariages ?
 
-Dans un rayon d'environ une heure autour de Concarneau, de Brest à Vannes. Pour une réception près des plages, voyez la page [Bénodet et Fouesnant](/food-truck-crepes-benodet-fouesnant) ; vers l'est, la page [Quimperlé et Pont-Aven](/food-truck-crepes-quimperle-pont-aven). Toutes les communes sont sur la page [zone d'intervention](/food-truck-crepes-bretagne).
+Dans un rayon d'environ une heure autour de Concarneau, de Brest à Vannes. Pour une réception près des plages, voyez la page [Bénodet et Fouesnant](/food-truck-crepes-benodet-fouesnant) ; vers l'est, la page [Quimperlé et Pont-Aven](/food-truck-crepes-quimperle-pont-aven). Dans le Morbihan, je viens à [Lorient](/food-truck-crepes-lorient), [Auray et Carnac](/food-truck-crepes-auray), [Vannes](/food-truck-crepes-vannes) et [Pontivy](/food-truck-crepes-pontivy) ; au nord, à [Landerneau](/food-truck-crepes-landerneau) et [Brest](/food-truck-crepes-brest). Toutes les communes sont sur la page [zone d'intervention](/food-truck-crepes-bretagne).
 
 ### Quelles dates sont possibles ?
 

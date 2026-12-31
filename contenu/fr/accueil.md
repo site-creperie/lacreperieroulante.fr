@@ -20,7 +20,7 @@ Une roulotte chez vous, et le repas devient l'animation. Galettes de blé noir e
 ## Prestations
 
 - **[Mariages et retours de noces](/food-truck-crepes-mariage)** : repas principal, buffet animé ou [brunch du lendemain](/lendemain-de-mariage), dès 30 invités.
-- **[Anniversaires et événements privés](/food-truck-anniversaire)** : anniversaires, baptêmes, communions, fêtes de famille, concerts. Tous les types d'événements sur la page [Événements](/evenements).
+- **[Anniversaires et événements privés](/food-truck-anniversaire)** : anniversaires, [baptêmes](/traiteur-bapteme), [communions](/traiteur-communion), [fêtes de famille](/fetes-de-famille), [festivals et kermesses](/food-truck-festival-kermesse). Tous les types d'événements sur la page [Événements](/evenements).
 - **[Entreprises](/traiteur-crepes-entreprise)** : séminaires, pots de départ, portes ouvertes. Une crêperie ambulante dans votre cour, sans logistique côté entreprise.
 - **Cours de crêpes** à domicile, particuliers ou collectifs, en couple, ou en cadeau : pâtes de blé noir et de froment, cuissons, sur votre billig ou celle d'Arnaud.
 

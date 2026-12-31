@@ -40,10 +40,14 @@ Le [calculateur de devis](https://lacreperieroulante.fr/menu#calc) refait le cal
 |---|---|---|---|
 | [Quimperlé](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven) | 34 km | environ 30 min | 25,50 € |
 | [Lorient](https://lacreperieroulante.fr/food-truck-crepes-lorient) | 55 km | environ 46 min | 41,25 € |
-| Lanester | 56 km | environ 45 min | 42,00 € |
-| Hennebont | 62 km | environ 50 min | 46,50 € |
+| [Lanester](https://lacreperieroulante.fr/food-truck-crepes-hennebont-lanester) | 56 km | environ 45 min | 42,00 € |
+| [Hennebont](https://lacreperieroulante.fr/food-truck-crepes-hennebont-lanester) | 62 km | environ 50 min | 46,50 € |
 
 Voir toute la zone : [Morbihan](https://lacreperieroulante.fr/food-truck-crepes-morbihan) et [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne).
+
+## Pour les familles et les associations
+
+À Lorient, je ne viens pas que pour les entreprises. Je cuis aussi pour un [baptême](https://lacreperieroulante.fr/traiteur-bapteme), un [anniversaire](https://lacreperieroulante.fr/food-truck-anniversaire), un [mariage](https://lacreperieroulante.fr/food-truck-crepes-mariage) ou une [kermesse](https://lacreperieroulante.fr/food-truck-festival-kermesse).
 
 ## Questions fréquentes
 

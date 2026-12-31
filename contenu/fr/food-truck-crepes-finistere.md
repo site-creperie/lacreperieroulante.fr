@@ -23,18 +23,19 @@ Autour de Concarneau, Trégunc, Fouesnant, Pont-Aven ou Rosporden sont à moins 
 |---|---|---|---|
 | Trégunc | 7 km | environ 11 min | 5,25 € |
 | [Fouesnant](/food-truck-crepes-benodet-fouesnant) | 14 km | environ 21 min | 10,50 € |
-| Rosporden | 14 km | environ 19 min | 10,50 € |
+| [Rosporden](/food-truck-crepes-rosporden) | 14 km | environ 19 min | 10,50 € |
 | [Pont-Aven](/food-truck-crepes-quimperle-pont-aven) | 15 km | environ 21 min | 11,25 € |
 | [Bénodet](/food-truck-crepes-benodet-fouesnant) | 22 km | environ 31 min | 16,50 € |
 | [Quimper](/food-truck-crepes-quimper) | 28 km | environ 26 min | 21,00 € |
 | [Quimperlé](/food-truck-crepes-quimperle-pont-aven) | 34 km | environ 30 min | 25,50 € |
+| [Pont-l'Abbé](/food-truck-crepes-pont-l-abbe) | 44 km | environ 39 min | 33,00 € |
 | [Douarnenez](/food-truck-crepes-douarnenez) | 51 km | environ 48 min | 38,25 € |
 | Châteaulin | 52 km | environ 42 min | 39,00 € |
-| Carhaix-Plouguer | 64 km | environ 68 min | 48,00 € |
-| Landerneau | 85 km | environ 68 min | 63,75 € |
+| [Carhaix-Plouguer](/food-truck-crepes-carhaix) | 64 km | environ 68 min | 48,00 € |
+| [Landerneau](/food-truck-crepes-landerneau) | 85 km | environ 68 min | 63,75 € |
 | [Brest](/food-truck-crepes-brest) | 92 km | environ 73 min | 69,00 € |
 
-Pages détaillées : [Concarneau](/creperie-ambulante-concarneau), [Bénodet et Fouesnant](/food-truck-crepes-benodet-fouesnant), [Quimperlé et Pont-Aven](/food-truck-crepes-quimperle-pont-aven), [Quimper](/food-truck-crepes-quimper), [Douarnenez](/food-truck-crepes-douarnenez) et [Brest](/food-truck-crepes-brest).
+Pages détaillées : [Concarneau](/creperie-ambulante-concarneau), [Bénodet et Fouesnant](/food-truck-crepes-benodet-fouesnant), [Quimperlé et Pont-Aven](/food-truck-crepes-quimperle-pont-aven), [Quimper](/food-truck-crepes-quimper), [Rosporden](/food-truck-crepes-rosporden), [Pont-l'Abbé et le pays bigouden](/food-truck-crepes-pont-l-abbe), [Douarnenez](/food-truck-crepes-douarnenez), [Carhaix-Plouguer](/food-truck-crepes-carhaix), [Landerneau](/food-truck-crepes-landerneau) et [Brest](/food-truck-crepes-brest).
 
 ## Mes producteurs sont finistériens
 
@@ -44,7 +45,7 @@ La farine bio vient du Moulin de Kervéguen, les œufs du GAEC Sanceau à Trégu
 
 ## Pour quels événements
 
-[Mariages](/food-truck-crepes-mariage), [lendemains de mariage](/lendemain-de-mariage), [anniversaires](/food-truck-anniversaire), [repas d'entreprise et séminaires](/traiteur-crepes-entreprise), baptêmes, fêtes de famille. Les formules et les prix sont sur la page [menus et tarifs](/menu).
+[Mariages](/food-truck-crepes-mariage), [lendemains de mariage](/lendemain-de-mariage), [baptêmes](/traiteur-bapteme), [communions](/traiteur-communion), [anniversaires](/food-truck-anniversaire), [fêtes de famille](/fetes-de-famille), [kermesses et festivals](/food-truck-festival-kermesse), [repas d'entreprise](/traiteur-crepes-entreprise). Les formules et les prix sont sur la page [menus et tarifs](/menu).
 
 ## Questions fréquentes
 

@@ -52,6 +52,10 @@ Soit 1 237,25 € pour 50 personnes. Le menu Rennais met à l'honneur la galette
 
 Un emplacement stable d'environ 3 m × 3 m et une prise de 16 ampères. Si votre rue est étroite ou en pente, envoyez-moi une photo de l'accès avec votre demande : je vous dis si la roulotte passe, ou si je m'installe sur tables, sous barnum ou en salle.
 
+## Fêtes de village et réunions de famille
+
+À Douarnenez, la roulotte trouve sa place dans une [fête de quartier ou une kermesse](https://lacreperieroulante.fr/food-truck-festival-kermesse), comme dans le jardin d'une [grande famille réunie](https://lacreperieroulante.fr/fetes-de-famille) ou après un [baptême](https://lacreperieroulante.fr/traiteur-bapteme).
+
 ## Questions fréquentes
 
 ### Combien coûte le déplacement jusqu'à Douarnenez ?

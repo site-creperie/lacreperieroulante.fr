@@ -24,7 +24,7 @@ La roulotte tient sur 3 m × 3 m. Un bout de pelouse ou une cour stable et une p
 | Trégunc | 7 km | environ 11 min | 5,25 € |
 | Melgven | 9 km | environ 13 min | 6,75 € |
 | La Forêt-Fouesnant | 11 km | environ 15 min | 8,25 € |
-| Rosporden | 14 km | environ 19 min | 10,50 € |
+| [Rosporden](https://lacreperieroulante.fr/food-truck-crepes-rosporden) | 14 km | environ 19 min | 10,50 € |
 | Névez | 14 km | environ 21 min | 10,50 € |
 | Saint-Évarzec | 15 km | environ 19 min | 11,25 € |
 | Elliant | 19 km | environ 23 min | 14,25 € |
@@ -66,6 +66,10 @@ De début juillet à fin août. Pour les horaires, ou pour savoir si vous pouvez
 ## Mes producteurs sont des voisins
 
 Les œufs viennent du GAEC Sanceau, à Trégunc. Le jambon, l'andouille et les saucisses fermières arrivent de chez Pierre Calvez, à Saint-Évarzec. La farine bio est moulue sur meule de granit au Moulin de Kervéguen. Tout est raconté sur la page [produits bio et locaux](https://lacreperieroulante.fr/produits-bio-locaux).
+
+## Vos fêtes à Concarneau et à Trégunc
+
+À domicile, la route ne coûte presque rien : c'est le bon endroit pour un [anniversaire](https://lacreperieroulante.fr/food-truck-anniversaire), un [baptême](https://lacreperieroulante.fr/traiteur-bapteme), une [communion](https://lacreperieroulante.fr/traiteur-communion) ou un [mariage](https://lacreperieroulante.fr/food-truck-crepes-mariage), même tout près de la Ville close.
 
 ## Questions fréquentes
 

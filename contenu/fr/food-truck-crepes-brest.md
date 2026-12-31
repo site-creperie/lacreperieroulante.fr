@@ -51,10 +51,14 @@ Le [calculateur de devis](/menu#calc) refait le calcul avec votre nombre d'invit
 |---|---|---|---|
 | [Quimper](/food-truck-crepes-quimper) | 28 km | environ 26 min | 21,00 € |
 | Châteaulin | 52 km | environ 42 min | 39,00 € |
-| Landerneau | 85 km | environ 68 min | 63,75 € |
+| [Landerneau](/food-truck-crepes-landerneau) | 85 km | environ 68 min | 63,75 € |
 | [Brest](/food-truck-crepes-brest) | 92 km | environ 73 min | 69,00 € |
 
 Voir toute la zone : [Finistère](/food-truck-crepes-finistere) et [zone d'intervention](/food-truck-crepes-bretagne).
+
+## Les événements qui valent la route jusqu'à Brest
+
+Un [mariage](/food-truck-crepes-mariage), une [inauguration](/food-truck-salon-inauguration), une grande [cousinade](/fetes-de-famille) ou une [communion](/traiteur-communion) à plusieurs familles : plus vous êtes nombreux, moins le déplacement pèse.
 
 ## Questions fréquentes
 

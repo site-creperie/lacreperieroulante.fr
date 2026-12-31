@@ -1,6 +1,6 @@
 ---
 adresse: /food-truck-anniversaire
-titre: Food truck crêpes pour anniversaire, crêpier à domicile | La Crêperie Roulante
+titre: Food truck anniversaire : crêpier traiteur à domicile | La Crêperie Roulante
 description: Un crêpier à domicile pour votre anniversaire : galettes et crêpes à volonté cuites devant vos invités, dès 30 personnes, tarif enfant dès 10,90 €. Autour de Concarneau.
 titre_court: Anniversaire
 resume: l'anniversaire avec un crêpier à domicile, du goûter d'enfants à la fête des 50 ans, avec un exemple de budget adultes et enfants.
@@ -46,9 +46,21 @@ Le tarif enfant s'applique aux moins de 12 ans. Pour un anniversaire d'enfant, l
 
 Ajoutez des mange-debout (7 € pièce) et des tabourets (2 € pièce) si vos invités restent debout. Le [calculateur de devis](/menu#calc) refait le calcul avec vos chiffres.
 
+## Repas d'anniversaire d'enfant ou buffet d'adultes
+
+| Fête | Formule conseillée | L'idée |
+|---|---|---|
+| **Anniversaire d'enfant**, avec les familles | Complète, 10,90 € par enfant | Une galette, puis des crêpes au Nutella pour souffler les bougies |
+| **18 ou 20 ans** | Rennais, 20,90 € | La galette saucisse, qui se mange debout |
+| **40, 50 ou 60 ans** | Gourmand, 23,90 € | Un buffet qui se termine par une crêpe flambée |
+
+## Où je viens pour un anniversaire
+
+[Concarneau](/creperie-ambulante-concarneau), [Rosporden](/food-truck-crepes-rosporden), [Quimper](/food-truck-crepes-quimper), [Pont-l'Abbé](/food-truck-crepes-pont-l-abbe), [Hennebont et Lanester](/food-truck-crepes-hennebont-lanester), et toute ma zone en [Finistère](/food-truck-crepes-finistere) et en [Morbihan](/food-truck-crepes-morbihan).
+
 ## Baptêmes, communions et fêtes de famille
 
-La même formule fonctionne pour un **baptême**, une **communion** ou une **profession de foi**, une crémaillère, une cousinade, des noces d'or. Le repas de famille se prend au jardin ou dans la salle, sans que personne reste en cuisine. Je propose aussi un menu sans porc pour les familles qui le souhaitent. Voir tous les [événements](/evenements) que j'accompagne.
+La même formule fonctionne pour un [baptême](/traiteur-bapteme), une [communion ou une profession de foi](/traiteur-communion), une crémaillère, une [cousinade ou des noces d'or](/fetes-de-famille). Le repas de famille se prend au jardin ou dans la salle, sans que personne reste en cuisine. Je propose aussi un [menu sans porc](/traiteur-bar-mitzvah) pour les familles qui le souhaitent. Voir tous les [événements](/evenements) que j'accompagne.
 
 {{image: roulotte-maison-pierre-volets-bleus | Roulotte à crêpes installée devant une maison en pierre aux volets bleus | Devant une maison de famille, en Finistère}}
 

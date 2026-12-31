@@ -36,6 +36,23 @@ Prenons 80 adultes, le menu Forestier, la vaisselle, le barnum avec ses murs et 
 
 Avec le menu Gourmand, le même mariage revient à 2 164,50 €. Vous pouvez refaire le calcul avec vos chiffres sur le [calculateur de devis](https://lacreperieroulante.fr/menu#calc), puis me demander un devis précis.
 
+## Prix d'un food truck pour un mariage, selon le nombre d'invités
+
+Voici ce que coûte le repas seul, à volonté, au tarif adulte. Ajoutez la vaisselle (2 € par personne) et le déplacement (0,75 € par kilomètre, trajet aller).
+
+| Invités | Menu Forestier | Menu Gourmand |
+|---|---|---|
+| 50 | 995,00 € | 1 195,00 € |
+| 80 | 1 592,00 € | 1 912,00 € |
+| 100 | 1 990,00 € | 2 390,00 € |
+| 150 | 2 985,00 € | 3 585,00 € |
+
+## Un repas de mariage original, ou un buffet qui s'anime
+
+- **En repas principal**, la roulotte remplace le service à table : galettes en plat, crêpes en dessert.
+- **En buffet**, elle complète votre traiteur, au vin d'honneur ou en fin de soirée si les horaires le permettent.
+- **Le lendemain**, elle devient le [brunch du retour de noces](https://lacreperieroulante.fr/lendemain-de-mariage).
+
 ## Le déroulé du jour J
 
 1. **Avant le mariage**, on se parle au téléphone : heure du repas, nombre d'invités, enfants, allergies, emplacement de la roulotte. Vous recevez un devis clair sous 48 h.
@@ -57,7 +74,7 @@ Oui, pour le repas principal comme pour un buffet animé : galettes salées en p
 
 ### Où intervenez-vous pour les mariages ?
 
-Dans un rayon d'environ une heure autour de Concarneau, de Brest à Vannes. Pour une réception près des plages, voyez la page [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant) ; vers l'est, la page [Quimperlé et Pont-Aven](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven). Toutes les communes sont sur la page [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne).
+Dans un rayon d'environ une heure autour de Concarneau, de Brest à Vannes. Pour une réception près des plages, voyez la page [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant) ; vers l'est, la page [Quimperlé et Pont-Aven](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven). Dans le Morbihan, je viens à [Lorient](https://lacreperieroulante.fr/food-truck-crepes-lorient), [Auray et Carnac](https://lacreperieroulante.fr/food-truck-crepes-auray), [Vannes](https://lacreperieroulante.fr/food-truck-crepes-vannes) et [Pontivy](https://lacreperieroulante.fr/food-truck-crepes-pontivy) ; au nord, à [Landerneau](https://lacreperieroulante.fr/food-truck-crepes-landerneau) et [Brest](https://lacreperieroulante.fr/food-truck-crepes-brest). Toutes les communes sont sur la page [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne).
 
 ### Quelles dates sont possibles ?
 

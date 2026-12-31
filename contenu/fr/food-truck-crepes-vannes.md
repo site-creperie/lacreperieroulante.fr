@@ -50,11 +50,15 @@ Le [calculateur de devis](/menu#calc) refait le calcul avec votre nombre d'invit
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
 | [Lorient](/food-truck-crepes-lorient) | 55 km | environ 46 min | 41,25 € |
-| Auray | 87 km | environ 68 min | 65,25 € |
-| Pontivy | 106 km | environ 83 min | 79,50 € |
+| [Auray](/food-truck-crepes-auray) | 87 km | environ 68 min | 65,25 € |
+| [Pontivy](/food-truck-crepes-pontivy) | 106 km | environ 83 min | 79,50 € |
 | [Vannes](/food-truck-crepes-vannes) | 106 km | environ 79 min | 79,50 € |
 
 Voir toute la zone : [Morbihan](/food-truck-crepes-morbihan) et [zone d'intervention](/food-truck-crepes-bretagne).
+
+## Autres fêtes autour de Vannes
+
+Je viens aussi pour un [brunch de lendemain de mariage](/lendemain-de-mariage), une [réunion de famille](/fetes-de-famille), une [communion](/traiteur-communion) ou un [salon professionnel](/food-truck-salon-inauguration).
 
 ## Questions fréquentes
 

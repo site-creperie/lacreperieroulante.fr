@@ -26,25 +26,40 @@ Chaque page du site existe aussi en Markdown : ajouter `.md` à l'adresse (accue
 
 - [Événements](https://lacreperieroulante.fr/evenements.md): tous les événements où la roulotte s'installe, avec les formules, la logistique et les liens vers chaque prestation.
 - [Mariage](https://lacreperieroulante.fr/food-truck-crepes-mariage.md): le repas de mariage en food truck crêpes, avec un exemple de budget pour 80 invités, le déroulé du jour J et les questions des mariés.
+- [Fêtes de famille](https://lacreperieroulante.fr/fetes-de-famille.md): les fêtes de famille (cousinade, crémaillère, fiançailles, EVJF, noces d'or) avec un crêpier à domicile, et un exemple de budget pour 62 personnes.
 - [Anniversaire](https://lacreperieroulante.fr/food-truck-anniversaire.md): l'anniversaire avec un crêpier à domicile, du goûter d'enfants à la fête des 50 ans, avec un exemple de budget adultes et enfants.
+- [Festivals et kermesses](https://lacreperieroulante.fr/food-truck-festival-kermesse.md): le food truck crêpes pour les organisateurs de festivals, kermesses, fêtes de village et repas de bénévoles, avec la liste des points à préparer.
 - [Lendemain de mariage](https://lacreperieroulante.fr/lendemain-de-mariage.md): le brunch du lendemain de mariage (retour de noces) en crêpes à volonté, avec un exemple de budget pour 40 invités.
+- [Baptême](https://lacreperieroulante.fr/traiteur-bapteme.md): le repas de baptême en galettes et crêpes à volonté, avec des idées de menu, un exemple de budget et le déroulé de la journée.
+- [Communion et profession de foi](https://lacreperieroulante.fr/traiteur-communion.md): le repas de communion ou de profession de foi en crêpes à volonté, avec trois idées de menu et un exemple de budget.
+- [Bar et bat mitzvah](https://lacreperieroulante.fr/traiteur-bar-mitzvah.md): le repas de bar ou bat mitzvah avec un menu de galettes et crêpes sans porc, et les questions à régler avant de réserver.
 
 ## Entreprises
 
 - [Entreprises](https://lacreperieroulante.fr/traiteur-crepes-entreprise.md): le food truck crêpes pour les entreprises (séminaires, portes ouvertes, pots de départ, déjeuners d'équipe), avec un exemple de budget pour 60 personnes.
+- [Salons et inaugurations](https://lacreperieroulante.fr/food-truck-salon-inauguration.md): le food truck crêpes pour les salons, inaugurations et portes ouvertes, avec un exemple de budget pour 80 invités.
+- [Team building et atelier crêpes](https://lacreperieroulante.fr/team-building-atelier-crepes.md): l'atelier crêpes pour les équipes (apprendre à tourner sur la billig) et le repas de team building, avec un exemple de budget pour 40 personnes.
 
 ## Zones
 
 - [Zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne.md): la zone d'intervention (environ 1 h autour de Concarneau, de Brest à Vannes), avec les distances et frais de déplacement par commune.
 - [Concarneau](https://lacreperieroulante.fr/creperie-ambulante-concarneau.md): la crêperie ambulante à Concarneau, à domicile dès 30 invités ou l'été dans quatre campings voisins, avec un exemple de budget.
+- [Auray et Carnac](https://lacreperieroulante.fr/food-truck-crepes-auray.md): le food truck crêpes à Auray et Carnac (87 à 97 km de Concarneau), avec un exemple de budget pour un brunch du lendemain de mariage.
 - [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant.md): le food truck crêpes à Bénodet et Fouesnant (14 à 22 km de Concarneau), avec un exemple de budget pour un mariage.
 - [Brest](https://lacreperieroulante.fr/food-truck-crepes-brest.md): le food truck crêpes à Brest (92 km de Concarneau, 69,00 € de déplacement), avec un exemple de budget.
+- [Carhaix-Plouguer](https://lacreperieroulante.fr/food-truck-crepes-carhaix.md): le food truck crêpes à Carhaix-Plouguer et en centre Bretagne (46 à 64 km de Concarneau), avec un exemple de budget pour une association.
 - [Douarnenez](https://lacreperieroulante.fr/food-truck-crepes-douarnenez.md): le food truck crêpes à Douarnenez (51 km de Concarneau, 38,25 € de déplacement), avec un exemple de budget pour 50 personnes.
 - [Finistère](https://lacreperieroulante.fr/food-truck-crepes-finistere.md): le Finistère, de Concarneau à Brest, avec les distances et frais de déplacement des principales communes.
+- [Hennebont et Lanester](https://lacreperieroulante.fr/food-truck-crepes-hennebont-lanester.md): le food truck crêpes à Hennebont et Lanester (56 à 62 km de Concarneau), avec un exemple de budget pour un déjeuner d'entreprise.
+- [Landerneau](https://lacreperieroulante.fr/food-truck-crepes-landerneau.md): le food truck crêpes à Landerneau (85 km de Concarneau, 63,75 € de déplacement), avec un exemple de budget de mariage pour 70 invités.
 - [Lorient](https://lacreperieroulante.fr/food-truck-crepes-lorient.md): le food truck crêpes à Lorient (55 km de Concarneau, 41,25 € de déplacement), avec un exemple de budget.
 - [Morbihan](https://lacreperieroulante.fr/food-truck-crepes-morbihan.md): le Morbihan, de Lorient à Vannes et Pontivy, avec les distances et frais de déplacement.
+- [Ploemeur et Guidel](https://lacreperieroulante.fr/food-truck-crepes-ploemeur-guidel.md): le food truck crêpes à Ploemeur et Guidel (48 à 54 km de Concarneau), avec un exemple de budget pour une communion.
+- [Pont-l'Abbé et pays bigouden](https://lacreperieroulante.fr/food-truck-crepes-pont-l-abbe.md): le food truck crêpes à Pont-l'Abbé et dans le pays bigouden (44 à 56 km de Concarneau), avec un exemple de budget pour un baptême.
+- [Pontivy](https://lacreperieroulante.fr/food-truck-crepes-pontivy.md): le food truck crêpes à Pontivy (106 km de Concarneau, 79,50 € de déplacement), avec un exemple de budget pour une cousinade de 70 personnes.
 - [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper.md): le food truck crêpes à Quimper (28 km de Concarneau, 21,00 € de déplacement), avec un exemple de budget.
 - [Quimperlé et Pont-Aven](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven.md): le food truck crêpes à Quimperlé et Pont-Aven (15 à 34 km de Concarneau), avec un exemple de budget pour un baptême.
+- [Rosporden](https://lacreperieroulante.fr/food-truck-crepes-rosporden.md): le food truck crêpes à Rosporden, Elliant, Bannalec et Scaër (14 à 28 km de Concarneau), avec un exemple de budget d'anniversaire.
 - [Vannes](https://lacreperieroulante.fr/food-truck-crepes-vannes.md): le food truck crêpes à Vannes (106 km de Concarneau, 79,50 € de déplacement), avec un exemple de budget.
 
 ## La crêperie

@@ -37,6 +37,10 @@ Si vous me réservez pour le repas de [mariage](https://lacreperieroulante.fr/fo
 
 ## Questions fréquentes
 
+### Où venez-vous pour un lendemain de mariage ?
+
+Dans toute ma zone, à une heure de route environ de Concarneau : [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant), [Auray et Carnac](https://lacreperieroulante.fr/food-truck-crepes-auray), et les autres communes du [Finistère](https://lacreperieroulante.fr/food-truck-crepes-finistere) et du [Morbihan](https://lacreperieroulante.fr/food-truck-crepes-morbihan).
+
 ### À quelle heure commencez-vous le brunch ?
 
 À l'heure qui vous arrange. J'arrive une heure avant le service pour m'installer, puis je cuis en continu tant que les invités ont faim. On fixe l'horaire ensemble au moment du devis.

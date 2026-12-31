@@ -20,13 +20,17 @@ liens: [/food-truck-crepes-lorient, /food-truck-crepes-vannes, /food-truck-crepe
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
 | [Lorient](/food-truck-crepes-lorient) | 55 km | environ 46 min | 41,25 € |
-| Lanester | 56 km | environ 45 min | 42,00 € |
-| Hennebont | 62 km | environ 50 min | 46,50 € |
-| Auray | 87 km | environ 68 min | 65,25 € |
+| [Lanester](/food-truck-crepes-hennebont-lanester) | 56 km | environ 45 min | 42,00 € |
+| [Hennebont](/food-truck-crepes-hennebont-lanester) | 62 km | environ 50 min | 46,50 € |
+| [Auray](/food-truck-crepes-auray) | 87 km | environ 68 min | 65,25 € |
 | [Vannes](/food-truck-crepes-vannes) | 106 km | environ 79 min | 79,50 € |
-| Pontivy | 106 km | environ 83 min | 79,50 € |
+| [Pontivy](/food-truck-crepes-pontivy) | 106 km | environ 83 min | 79,50 € |
 
-Pages détaillées : [Lorient](/food-truck-crepes-lorient) et [Vannes](/food-truck-crepes-vannes).
+Pages détaillées : [Lorient](/food-truck-crepes-lorient), [Ploemeur et Guidel](/food-truck-crepes-ploemeur-guidel), [Hennebont et Lanester](/food-truck-crepes-hennebont-lanester), [Auray et Carnac](/food-truck-crepes-auray), [Vannes](/food-truck-crepes-vannes) et [Pontivy](/food-truck-crepes-pontivy).
+
+## Pour quels événements
+
+[Mariages](/food-truck-crepes-mariage), [lendemains de mariage](/lendemain-de-mariage), [baptêmes](/traiteur-bapteme), [communions](/traiteur-communion), [anniversaires](/food-truck-anniversaire), [fêtes de famille](/fetes-de-famille), [kermesses et festivals](/food-truck-festival-kermesse), [repas d'entreprise](/traiteur-crepes-entreprise).
 
 ## Ce qui ne change pas avec la distance
 

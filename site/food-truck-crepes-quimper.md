@@ -45,6 +45,10 @@ Le [calculateur de devis](https://lacreperieroulante.fr/menu#calc) refait le cal
 
 Voir toute la zone : [Finistère](https://lacreperieroulante.fr/food-truck-crepes-finistere) et [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne).
 
+## À Quimper, pour quelles fêtes
+
+Le déplacement reste court, alors les demandes sont variées : un [repas de baptême](https://lacreperieroulante.fr/traiteur-bapteme), une [communion](https://lacreperieroulante.fr/traiteur-communion), un [mariage](https://lacreperieroulante.fr/food-truck-crepes-mariage), ou un [atelier crêpes entre collègues](https://lacreperieroulante.fr/team-building-atelier-crepes).
+
 ## Questions fréquentes
 
 ### Venez-vous dans les salles de réception autour de Quimper ?

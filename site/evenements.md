@@ -11,10 +11,14 @@ Chaque événement a son rythme. Un repas de mariage ne se sert pas comme un go�
 | Mariage | Repas principal ou buffet animé, galettes puis crêpes à volonté | [Food truck crêpes pour mariage](https://lacreperieroulante.fr/food-truck-crepes-mariage) |
 | Lendemain de mariage | Brunch détendu, souvent dans le même lieu que la veille | [Brunch du lendemain](https://lacreperieroulante.fr/lendemain-de-mariage) |
 | Anniversaire | Repas ou goûter, tarif enfant pour les moins de 12 ans | [Food truck anniversaire](https://lacreperieroulante.fr/food-truck-anniversaire) |
-| Baptême, communion, profession de foi | Repas de famille après la cérémonie, à la maison ou en salle | Sur devis, détails par téléphone |
-| Fêtes de famille | Crémaillère, cousinade, fiançailles, noces d'or | Sur devis |
-| Concert, fête de village, kermesse | Service en continu pour un public nombreux | Sur devis |
+| Baptême | Repas de famille au retour de la cérémonie, à la maison ou en salle | [Repas de baptême](https://lacreperieroulante.fr/traiteur-bapteme) |
+| Communion, profession de foi | Un long déjeuner, avec trois idées de menu | [Repas de communion](https://lacreperieroulante.fr/traiteur-communion) |
+| Bar et bat mitzvah | Un menu de galettes et crêpes sans porc | [Repas de bar et bat mitzvah](https://lacreperieroulante.fr/traiteur-bar-mitzvah) |
+| Fêtes de famille | Crémaillère, cousinade, fiançailles, noces d'or, EVJF | [Fêtes de famille](https://lacreperieroulante.fr/fetes-de-famille) |
+| Festival, kermesse, fête de village | Service en continu devant le public, ou repas des bénévoles | [Festivals et kermesses](https://lacreperieroulante.fr/food-truck-festival-kermesse) |
 | Séminaire, porte ouverte, pot de départ | Une animation autant qu'un repas | [Traiteur crêpes pour entreprises](https://lacreperieroulante.fr/traiteur-crepes-entreprise) |
+| Team building | Un atelier crêpes, puis un repas à volonté | [Atelier crêpes en équipe](https://lacreperieroulante.fr/team-building-atelier-crepes) |
+| Salon, inauguration | Des galettes cuites devant vos visiteurs | [Salons et inaugurations](https://lacreperieroulante.fr/food-truck-salon-inauguration) |
 
 ## Les formules, pour tous les événements
 
@@ -27,6 +31,23 @@ Chaque événement a son rythme. Un repas de mariage ne se sert pas comme un go�
 
 Toutes les formules sont **à volonté** : je continue de cuire tant que vos invités ont faim. Pour un groupe de moins de 30 personnes, appelez-moi, je propose une formule adaptée.
 
+## Prix d'une location de food truck pour 50 ou 100 personnes
+
+Louer un food truck crêpes, c'est réserver le camion, le crêpier et le repas ensemble. Le prix dépend du nombre d'invités et de la formule. Voici le coût du repas, avant options et déplacement.
+
+| Formule | Repas pour 50 personnes | Repas pour 100 personnes |
+|---|---|---|
+| Complète | 845,00 € | 1 690,00 € |
+| Forestier | 995,00 € | 1 990,00 € |
+| Rennais | 1 045,00 € | 2 090,00 € |
+| Gourmand | 1 195,00 € | 2 390,00 € |
+
+Ces montants sont calculés au tarif adulte. Avec des enfants de moins de 12 ans, le total baisse : le [calculateur de devis](https://lacreperieroulante.fr/menu#calc) en tient compte.
+
+## Une animation culinaire autant qu'un repas
+
+La cuisson se fait devant vos invités, au rozell, sur la billig. C'est ce qui distingue un food truck événementiel d'un buffet livré : on regarde, on choisit sa garniture, on discute dans la file.
+
 ## Comment je m'installe
 
 J'arrive **une heure avant le service** avec la roulotte en bois. Il me faut un emplacement stable d'environ 3 m × 3 m, et autant pour le barnum si vous le prenez en option. Pas de place dehors ? Je m'installe à l'intérieur de votre salle, sur tables. Une prise électrique de 16 ampères suffit, et je viens avec mes billigs électriques ou au gaz, ma table et mon caisson isotherme.
@@ -35,7 +56,7 @@ En option, je fournis le barnum (50 €) et ses murs (10 €), une guirlande lum
 
 ## Où j'interviens
 
-Je me déplace dans un rayon d'environ **une heure de route autour de Concarneau** : jusqu'à Brest et Landerneau au nord-ouest, Carhaix-Plouguer au nord, Pontivy et Vannes à l'est. [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper), [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant), [Quimperlé et Pont-Aven](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven), [Douarnenez](https://lacreperieroulante.fr/food-truck-crepes-douarnenez), Lorient et Auray sont dans la [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne). Le déplacement est facturé 0,75 € par kilomètre, sur le trajet aller, et figure sur le devis.
+Je me déplace dans un rayon d'environ **une heure de route autour de Concarneau** : jusqu'à [Brest](https://lacreperieroulante.fr/food-truck-crepes-brest) et [Landerneau](https://lacreperieroulante.fr/food-truck-crepes-landerneau) au nord-ouest, [Carhaix-Plouguer](https://lacreperieroulante.fr/food-truck-crepes-carhaix) au nord, [Pontivy](https://lacreperieroulante.fr/food-truck-crepes-pontivy) et [Vannes](https://lacreperieroulante.fr/food-truck-crepes-vannes) à l'est. [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper), [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant), [Quimperlé et Pont-Aven](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven), [Douarnenez](https://lacreperieroulante.fr/food-truck-crepes-douarnenez), [Lorient](https://lacreperieroulante.fr/food-truck-crepes-lorient) et [Auray](https://lacreperieroulante.fr/food-truck-crepes-auray) sont dans la [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne). Le déplacement est facturé 0,75 € par kilomètre, sur le trajet aller, et figure sur le devis.
 
 Mes prestations ont lieu de **début mai à fin octobre**. L'hiver, je travaille en Savoie, mais je reste joignable pour vos devis : vous pouvez réserver votre date dès janvier.
 
