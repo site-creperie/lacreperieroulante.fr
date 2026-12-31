@@ -1,4 +1,4 @@
-# Un crêpier à domicile, chez vous
+# Crêpier à domicile en Finistère et Morbihan
 
 Vous invitez, je cuisine. **Crêpier diplômé** depuis 2010, je viens **à votre domicile** avec mes billigs, ma pâte et mes garnitures, et je cuis galettes et crêpes à volonté devant vos invités. Dès 30 personnes et **16,90 € par adulte**, dans un rayon d'une heure autour de Concarneau.
 

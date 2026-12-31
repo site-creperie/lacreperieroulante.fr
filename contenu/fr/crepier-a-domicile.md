@@ -4,8 +4,8 @@ titre: Crêpier à domicile en Finistère et Morbihan | La Crêperie Roulante
 description: Crêpier à domicile en Finistère et Morbihan : je cuis galettes et crêpes chez vous, au jardin ou à l'intérieur, dès 30 invités et 16,90 € par adulte. Cours de crêpes aussi.
 titre_court: Crêpier à domicile
 resume: le crêpier à domicile, au jardin ou à l'intérieur, dès 30 invités, avec le déroulé de la journée, la place à prévoir et les cours de crêpes.
-h1: Un crêpier à domicile, chez vous
-h1_accent: chez vous
+h1: Crêpier à domicile en Finistère et Morbihan
+h1_accent: en Finistère et Morbihan
 eyebrow: Au jardin ou à l'intérieur
 chapo: "Vous invitez, je cuisine. **Crêpier diplômé** depuis 2010, je viens **à votre domicile** avec mes billigs, ma pâte et mes garnitures, et je cuis galettes et crêpes à volonté devant vos invités. Dès 30 personnes et **16,90 € par adulte**, dans un rayon d'une heure autour de Concarneau."
 image: roulotte-maison-pierre-volets-bleus
