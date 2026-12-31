@@ -1,9 +1,9 @@
 ---
 adresse: /food-truck-crepes-bretagne
-titre: Food truck crêpes en Bretagne, autour de Concarneau | La Crêperie Roulante
-description: Zone d'intervention de La Crêperie Roulante : environ une heure de route autour de Concarneau, de Brest à Vannes. Distances et frais de déplacement commune par commune.
+titre: Food truck crêpes en Bretagne : la carte des villes | La Crêperie Roulante
+description: La carte des villes où La Crêperie Roulante se déplace, à environ une heure de Concarneau, de Brest à Vannes. Distances et frais de déplacement ville par ville.
 titre_court: Zone d'intervention
-resume: la zone d'intervention (environ 1 h autour de Concarneau, de Brest à Vannes), avec les distances et frais de déplacement par commune.
+resume: la carte des villes desservies (environ 1 h autour de Concarneau, de Brest à Vannes), avec les distances et frais de déplacement par commune.
 h1: Food truck crêpes en Bretagne, autour de Concarneau
 h1_accent: autour de Concarneau
 eyebrow: Zone d'intervention
@@ -11,16 +11,16 @@ chapo: "Je me déplace avec ma roulotte dans un rayon d'**environ une heure de r
 image: roulotte-pelouse-bord-de-mer
 image_alt: Roulotte de La Crêperie Roulante installée sur une pelouse en bord de mer
 priorite: 0.8
+visuel: carte
 type_page: CollectionPage
 llms_groupe: Zones
 liens: [/food-truck-crepes-finistere, /food-truck-crepes-morbihan, /evenements, /menu]
 ---
-## Deux départements, une heure de route
+## Toutes les villes où je me déplace
 
 Concarneau est au centre de ma zone. Je vais jusqu'à Brest, Landerneau, Carhaix-Plouguer, Pontivy et Vannes. Les Côtes-d'Armor et le pays de Morlaix sont en dehors.
 
-- [Food truck crêpes en Finistère](/food-truck-crepes-finistere) : [Concarneau](/creperie-ambulante-concarneau), [Quimper](/food-truck-crepes-quimper), [Bénodet et Fouesnant](/food-truck-crepes-benodet-fouesnant), [Quimperlé et Pont-Aven](/food-truck-crepes-quimperle-pont-aven), [Douarnenez](/food-truck-crepes-douarnenez), [Brest](/food-truck-crepes-brest), [Landerneau](/food-truck-crepes-landerneau), [Carhaix-Plouguer](/food-truck-crepes-carhaix), [Rosporden](/food-truck-crepes-rosporden), [Pont-l'Abbé](/food-truck-crepes-pont-l-abbe).
-- [Food truck crêpes en Morbihan](/food-truck-crepes-morbihan) : [Lorient](/food-truck-crepes-lorient), [Ploemeur et Guidel](/food-truck-crepes-ploemeur-guidel), [Hennebont et Lanester](/food-truck-crepes-hennebont-lanester), [Auray et Carnac](/food-truck-crepes-auray), [Vannes](/food-truck-crepes-vannes), [Pontivy](/food-truck-crepes-pontivy).
+{{carte}}
 
 ## Distances et frais de déplacement
 
@@ -33,8 +33,11 @@ Concarneau est au centre de ma zone. Je vais jusqu'à Brest, Landerneau, Carhaix
 | [Bénodet](/food-truck-crepes-benodet-fouesnant) | 22 km | environ 31 min | 16,50 € |
 | [Quimper](/food-truck-crepes-quimper) | 28 km | environ 26 min | 21,00 € |
 | [Quimperlé](/food-truck-crepes-quimperle-pont-aven) | 34 km | environ 30 min | 25,50 € |
+| [Pont-l'Abbé](/food-truck-crepes-pont-l-abbe) | 44 km | environ 39 min | 33,00 € |
+| [Guidel](/food-truck-crepes-ploemeur-guidel) | 48 km | environ 40 min | 36,00 € |
 | [Douarnenez](/food-truck-crepes-douarnenez) | 51 km | environ 48 min | 38,25 € |
 | Châteaulin | 52 km | environ 42 min | 39,00 € |
+| [Ploemeur](/food-truck-crepes-ploemeur-guidel) | 54 km | environ 46 min | 40,50 € |
 | [Lorient](/food-truck-crepes-lorient) | 55 km | environ 46 min | 41,25 € |
 | [Lanester](/food-truck-crepes-hennebont-lanester) | 56 km | environ 45 min | 42,00 € |
 | [Hennebont](/food-truck-crepes-hennebont-lanester) | 62 km | environ 50 min | 46,50 € |
@@ -42,10 +45,13 @@ Concarneau est au centre de ma zone. Je vais jusqu'à Brest, Landerneau, Carhaix
 | [Landerneau](/food-truck-crepes-landerneau) | 85 km | environ 68 min | 63,75 € |
 | [Auray](/food-truck-crepes-auray) | 87 km | environ 68 min | 65,25 € |
 | [Brest](/food-truck-crepes-brest) | 92 km | environ 73 min | 69,00 € |
+| [Carnac](/food-truck-crepes-auray) | 97 km | environ 77 min | 72,75 € |
 | [Vannes](/food-truck-crepes-vannes) | 106 km | environ 79 min | 79,50 € |
 | [Pontivy](/food-truck-crepes-pontivy) | 106 km | environ 83 min | 79,50 € |
 
 Distances routières depuis le centre de Concarneau. Le montant exact dépend de l'adresse de votre réception et figure sur le devis.
+
+{{image: roulotte-pelouse-bord-de-mer | Roulotte de La Crêperie Roulante installée sur une pelouse en bord de mer | La roulotte, installée en bord de mer}}
 
 ## Pour quels événements je me déplace
 

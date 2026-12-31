@@ -42,7 +42,7 @@ Chaque page du site existe aussi en Markdown : ajouter `.md` à l'adresse (accue
 
 ## Zones
 
-- [Zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne.md): la zone d'intervention (environ 1 h autour de Concarneau, de Brest à Vannes), avec les distances et frais de déplacement par commune.
+- [Zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne.md): la carte des villes desservies (environ 1 h autour de Concarneau, de Brest à Vannes), avec les distances et frais de déplacement par commune.
 - [Concarneau](https://lacreperieroulante.fr/creperie-ambulante-concarneau.md): la crêperie ambulante à Concarneau, à domicile dès 30 invités ou l'été dans quatre campings voisins, avec un exemple de budget.
 - [Auray et Carnac](https://lacreperieroulante.fr/food-truck-crepes-auray.md): le food truck crêpes à Auray et Carnac (87 à 97 km de Concarneau), avec un exemple de budget pour un brunch du lendemain de mariage.
 - [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant.md): le food truck crêpes à Bénodet et Fouesnant (14 à 22 km de Concarneau), avec un exemple de budget pour un mariage.

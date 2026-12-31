@@ -1501,3 +1501,35 @@ p.footer-credit { font-size: 0.8125rem; opacity: 0.75; }
   .sous-menu-large a { white-space: normal; font-size: 0.95rem; }
 }
 #sm-zones a[href$="-bretagne"], #sm-zones a[href$="-finistere"], #sm-zones a[href$="-morbihan"], #sm-evenements a[href="/evenements"] { font-weight: 800; color: var(--ink); }
+
+/* Carte des villes desservies */
+.carte-villes { max-width: 1000px; margin: 0 auto; }
+.carte-svg { display: block; width: 100%; height: auto; background: #DDEAEE; border-radius: var(--radius); box-shadow: var(--shadow-soft); }
+.carte-dep { fill: var(--paper); }
+.carte-voisin { fill: #EEE9DF; stroke: #D5CCB8; stroke-width: 1; }
+.carte-hors { font-size: 20px; fill: #7A7266; }
+.carte-zone { fill: var(--gold-soft); }
+.carte-lim { fill: none; stroke: #B9AB8A; stroke-width: 1.5; stroke-linejoin: round; }
+.carte-nomdep { font-family: var(--font-titre); font-size: 25px; font-style: italic; fill: #6F5320; text-anchor: middle; }
+.carte-trait { stroke: var(--ink-soft); stroke-width: 1.3; }
+.carte-ville circle { fill: var(--terra-action); stroke: var(--white); stroke-width: 2.5; }
+.carte-ville text { font-family: var(--font-corps); font-size: 20px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: rgba(255,255,255,.85); stroke-width: 4px; stroke-linejoin: round; }
+.carte-ville.grande text { font-size: 24px; font-weight: 800; }
+.carte-ville.sans-page circle { fill: var(--gold-ink); }
+.carte-depart text { font-family: var(--font-titre); font-size: 32px; fill: var(--terra-action); }
+.carte-depart .coeur { fill: var(--white); stroke: none; }
+a.carte-ville:hover text, a.carte-ville:focus-visible text { fill: var(--terra-action); text-decoration: underline; }
+.carte-villes figcaption { margin-top: 10px; font-size: .92rem; color: var(--ink-soft); text-align: center; }
+.carte-listes { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; }
+.carte-groupe h3 { margin: 0 0 12px; }
+.prose .carte-groupe ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.prose .carte-groupe li { margin: 0; padding: 0; }
+.carte-groupe li a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 16px; background: var(--white); border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-size: 1rem; font-weight: 600; text-decoration: none; }
+.carte-groupe li a:hover { border-color: var(--terra-soft); color: var(--terra-action); }
+@media (max-width: 640px) {
+  .carte-ville:not(.grande):not(.carte-depart) text, .carte-ville:not(.grande):not(.carte-depart) .carte-trait { display: none; }
+  .carte-ville.grande text { font-size: 34px; }
+  .carte-depart text { font-size: 44px; }
+  .carte-nomdep { display: none; }
+  .carte-listes { grid-template-columns: 1fr; }
+}
