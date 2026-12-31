@@ -55,6 +55,10 @@ Les formules s'appliquent à partir de 30 invités, sans maximum. Comme la cuiss
 
 Oui, pour le repas principal comme pour un buffet animé : galettes salées en plat, crêpes sucrées en dessert. Vous pouvez aussi garder un traiteur pour le vin d'honneur et me confier le repas. On en parle au moment du devis.
 
+### Où intervenez-vous pour les mariages ?
+
+Dans un rayon d'environ une heure autour de Concarneau, de Brest à Vannes. Pour une réception près des plages, voyez la page [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant) ; vers l'est, la page [Quimperlé et Pont-Aven](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven). Toutes les communes sont sur la page [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne).
+
 ### Quelles dates sont possibles ?
 
 Je fais les prestations de début mai à fin octobre. Réservez dès que vous avez la date et le lieu. Je réponds aux demandes de devis toute l'année, même l'hiver.
@@ -71,4 +75,4 @@ La galette de blé noir est naturellement sans gluten : farine de blé noir, eau
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/food-truck-crepes-mariage · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/food-truck-crepes-mariage · Mise à jour : 2026-12-31

@@ -9,19 +9,19 @@ Autour de Concarneau, Trégunc, Fouesnant, Pont-Aven ou Rosporden sont à moins 
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
 | Trégunc | 7 km | environ 11 min | 5,25 € |
-| Fouesnant | 14 km | environ 21 min | 10,50 € |
+| [Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant) | 14 km | environ 21 min | 10,50 € |
 | Rosporden | 14 km | environ 19 min | 10,50 € |
-| Pont-Aven | 15 km | environ 21 min | 11,25 € |
-| Bénodet | 22 km | environ 31 min | 16,50 € |
+| [Pont-Aven](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven) | 15 km | environ 21 min | 11,25 € |
+| [Bénodet](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant) | 22 km | environ 31 min | 16,50 € |
 | [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper) | 28 km | environ 26 min | 21,00 € |
-| Quimperlé | 34 km | environ 30 min | 25,50 € |
-| Douarnenez | 51 km | environ 48 min | 38,25 € |
+| [Quimperlé](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven) | 34 km | environ 30 min | 25,50 € |
+| [Douarnenez](https://lacreperieroulante.fr/food-truck-crepes-douarnenez) | 51 km | environ 48 min | 38,25 € |
 | Châteaulin | 52 km | environ 42 min | 39,00 € |
 | Carhaix-Plouguer | 64 km | environ 68 min | 48,00 € |
 | Landerneau | 85 km | environ 68 min | 63,75 € |
 | [Brest](https://lacreperieroulante.fr/food-truck-crepes-brest) | 92 km | environ 73 min | 69,00 € |
 
-Pages détaillées : [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper) et [Brest](https://lacreperieroulante.fr/food-truck-crepes-brest).
+Pages détaillées : [Concarneau](https://lacreperieroulante.fr/creperie-ambulante-concarneau), [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant), [Quimperlé et Pont-Aven](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven), [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper), [Douarnenez](https://lacreperieroulante.fr/food-truck-crepes-douarnenez) et [Brest](https://lacreperieroulante.fr/food-truck-crepes-brest).
 
 ## Mes producteurs sont finistériens
 
@@ -53,4 +53,4 @@ Les formules à volonté commencent à 30 invités. Pour un plus petit groupe, a
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/food-truck-crepes-finistere · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/food-truck-crepes-finistere · Mise à jour : 2026-12-31

@@ -35,7 +35,7 @@ En option, je fournis le barnum (50 €) et ses murs (10 €), une guirlande lum
 
 ## Où j'interviens
 
-Je me déplace dans un rayon d'environ **une heure de route autour de Concarneau** : jusqu'à Brest et Landerneau au nord-ouest, Carhaix-Plouguer au nord, Pontivy et Vannes à l'est. Quimper, Bénodet, Fouesnant, Quimperlé, Lorient et Auray sont dans la zone. Le déplacement est facturé 0,75 € par kilomètre, sur le trajet aller, et figure sur le devis.
+Je me déplace dans un rayon d'environ **une heure de route autour de Concarneau** : jusqu'à Brest et Landerneau au nord-ouest, Carhaix-Plouguer au nord, Pontivy et Vannes à l'est. [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper), [Bénodet et Fouesnant](https://lacreperieroulante.fr/food-truck-crepes-benodet-fouesnant), [Quimperlé et Pont-Aven](https://lacreperieroulante.fr/food-truck-crepes-quimperle-pont-aven), [Douarnenez](https://lacreperieroulante.fr/food-truck-crepes-douarnenez), Lorient et Auray sont dans la [zone d'intervention](https://lacreperieroulante.fr/food-truck-crepes-bretagne). Le déplacement est facturé 0,75 € par kilomètre, sur le trajet aller, et figure sur le devis.
 
 Mes prestations ont lieu de **début mai à fin octobre**. L'hiver, je travaille en Savoie, mais je reste joignable pour vos devis : vous pouvez réserver votre date dès janvier.
 
@@ -61,4 +61,4 @@ Dès que vous avez la date et le lieu, demandez votre devis : il est gratuit, il
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/evenements · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/evenements · Mise à jour : 2026-12-31

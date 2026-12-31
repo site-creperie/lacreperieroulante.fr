@@ -48,4 +48,4 @@ Les formules à volonté commencent à 30 invités. Pour un plus petit groupe, a
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/food-truck-crepes-morbihan · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/food-truck-crepes-morbihan · Mise à jour : 2026-12-31

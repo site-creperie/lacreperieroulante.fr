@@ -19,7 +19,7 @@ liens: [/food-truck-crepes-finistere, /food-truck-crepes-morbihan, /evenements, 
 
 Concarneau est au centre de ma zone. Je vais jusqu'à Brest, Landerneau, Carhaix-Plouguer, Pontivy et Vannes. Les Côtes-d'Armor et le pays de Morlaix sont en dehors.
 
-- [Food truck crêpes en Finistère](/food-truck-crepes-finistere) : Quimper, Brest, Douarnenez, Quimperlé, Bénodet, Fouesnant, Landerneau, Carhaix-Plouguer.
+- [Food truck crêpes en Finistère](/food-truck-crepes-finistere) : [Concarneau](/creperie-ambulante-concarneau), [Quimper](/food-truck-crepes-quimper), [Bénodet et Fouesnant](/food-truck-crepes-benodet-fouesnant), [Quimperlé et Pont-Aven](/food-truck-crepes-quimperle-pont-aven), [Douarnenez](/food-truck-crepes-douarnenez), [Brest](/food-truck-crepes-brest), Landerneau, Carhaix-Plouguer.
 - [Food truck crêpes en Morbihan](/food-truck-crepes-morbihan) : Lorient, Hennebont, Auray, Vannes, Pontivy.
 
 ## Distances et frais de déplacement
@@ -27,13 +27,13 @@ Concarneau est au centre de ma zone. Je vais jusqu'à Brest, Landerneau, Carhaix
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
 | Trégunc | 7 km | environ 11 min | 5,25 € |
-| Fouesnant | 14 km | environ 21 min | 10,50 € |
+| [Fouesnant](/food-truck-crepes-benodet-fouesnant) | 14 km | environ 21 min | 10,50 € |
 | Rosporden | 14 km | environ 19 min | 10,50 € |
-| Pont-Aven | 15 km | environ 21 min | 11,25 € |
-| Bénodet | 22 km | environ 31 min | 16,50 € |
+| [Pont-Aven](/food-truck-crepes-quimperle-pont-aven) | 15 km | environ 21 min | 11,25 € |
+| [Bénodet](/food-truck-crepes-benodet-fouesnant) | 22 km | environ 31 min | 16,50 € |
 | [Quimper](/food-truck-crepes-quimper) | 28 km | environ 26 min | 21,00 € |
-| Quimperlé | 34 km | environ 30 min | 25,50 € |
-| Douarnenez | 51 km | environ 48 min | 38,25 € |
+| [Quimperlé](/food-truck-crepes-quimperle-pont-aven) | 34 km | environ 30 min | 25,50 € |
+| [Douarnenez](/food-truck-crepes-douarnenez) | 51 km | environ 48 min | 38,25 € |
 | Châteaulin | 52 km | environ 42 min | 39,00 € |
 | [Lorient](/food-truck-crepes-lorient) | 55 km | environ 46 min | 41,25 € |
 | Lanester | 56 km | environ 45 min | 42,00 € |

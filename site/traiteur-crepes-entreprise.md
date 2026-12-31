@@ -55,10 +55,10 @@ Oui. Le devis, gratuit et envoyé sous 48 h, détaille la formule, le nombre de 
 
 ### Jusqu'où vous déplacez-vous ?
 
-Dans un rayon d'environ une heure de route autour de Concarneau : Quimper, Brest, Landerneau, Carhaix-Plouguer, Lorient, Pontivy, Vannes et tout le secteur entre. Le déplacement est facturé 0,75 € par kilomètre, trajet aller.
+Dans un rayon d'environ une heure de route autour de Concarneau : [Concarneau](https://lacreperieroulante.fr/creperie-ambulante-concarneau), [Quimper](https://lacreperieroulante.fr/food-truck-crepes-quimper), [Douarnenez](https://lacreperieroulante.fr/food-truck-crepes-douarnenez), Brest, Landerneau, Carhaix-Plouguer, Lorient, Pontivy, Vannes et tout le secteur entre. Le déplacement est facturé 0,75 € par kilomètre, trajet aller.
 
 ---
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/traiteur-crepes-entreprise · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/traiteur-crepes-entreprise · Mise à jour : 2026-12-31

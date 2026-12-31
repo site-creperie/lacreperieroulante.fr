@@ -4,7 +4,7 @@ Je travaille un maximum avec des **produits bio et locaux** : farine bio moulue 
 
 ## Mes producteurs, à quelques kilomètres de la roulotte
 
-Une bonne galette commence par une bonne farine et de bons œufs. Je les achète chez des producteurs que je connais, autour de Concarneau.
+Une bonne galette commence par une bonne farine et de bons œufs. Je les achète chez des producteurs que je connais, autour de [Concarneau](https://lacreperieroulante.fr/creperie-ambulante-concarneau).
 
 | Produit | Producteur | Où |
 |---|---|---|
@@ -55,4 +55,4 @@ Oui : jambon de dinde ou de poulet, pastrami de bœuf ou de dinde, et des garnit
 
 La Crêperie Roulante · Arnaud Moalic, food truck crêpes et traiteur à Concarneau (29900), depuis 2013.  
 Téléphone : +33 6 14 36 03 27 · E-mail : lacreperieroulante@gmail.com · Devis gratuit : https://lacreperieroulante.fr/#devis  
-Page web : https://lacreperieroulante.fr/produits-bio-locaux · Mise à jour : 2026-12-10
+Page web : https://lacreperieroulante.fr/produits-bio-locaux · Mise à jour : 2026-12-31

@@ -49,7 +49,7 @@ Le [calculateur de devis](/menu#calc) refait le calcul avec votre nombre d'invit
 
 | Commune | Distance depuis Concarneau | Trajet | Frais de déplacement |
 |---|---|---|---|
-| Quimperlé | 34 km | environ 30 min | 25,50 € |
+| [Quimperlé](/food-truck-crepes-quimperle-pont-aven) | 34 km | environ 30 min | 25,50 € |
 | [Lorient](/food-truck-crepes-lorient) | 55 km | environ 46 min | 41,25 € |
 | Lanester | 56 km | environ 45 min | 42,00 € |
 | Hennebont | 62 km | environ 50 min | 46,50 € |
