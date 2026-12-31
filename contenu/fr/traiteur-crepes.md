@@ -22,13 +22,11 @@ liens: [/crepier-a-domicile, /food-truck-crepes-mariage, /menu, /produits-bio-lo
 
 Je ne livre pas de crêpes réchauffées. Chaque galette est garnie et pliée à la minute, devant celui qui va la manger. Vos invités choisissent, reviennent, et je continue tant qu'il reste des appétits.
 
-| | Avec un traiteur crêpes |
-|---|---|
-| **Cuisson** | À la minute, sur billig, devant vos invités |
-| **Quantité** | À volonté, en salé et en sucré |
-| **Place nécessaire** | Environ 3 m × 3 m et une prise de 16 ampères |
-| **Service** | Debout ou assis, au jardin, dans une cour ou en salle |
-| **Après le repas** | Je range tout |
+- **Cuisson :** à la minute, sur billig, devant vos invités.
+- **Quantité :** à volonté, en salé et en sucré.
+- **Place nécessaire :** environ 3 m × 3 m et une prise de 16 ampères.
+- **Service :** debout ou assis, au jardin, dans une cour ou en salle.
+- **Après le repas :** je range tout.
 
 ## Quelle formule choisir ?
 
