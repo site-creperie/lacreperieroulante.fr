@@ -35,7 +35,7 @@ def existe(chemin):
     return p.exists() or p.with_name(p.name + ".html").exists()
 
 
-pages = {adresse_de(f): f for f in SITE.rglob("*.html")}
+pages = {adresse_de(f): f for f in SITE.rglob("*.html") if not f.name.startswith("google")}  # hors fichier de validation Google
 entrants = {a: set() for a in pages}
 ids = {}
 
