@@ -512,6 +512,32 @@ def nav(page):
 </header>'''
 
 
+CARTE_GOOGLE = ("https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d600000!2d-3.7!3d47.98!3m2!1i1024!2i768!4f13.1"
+                "!3m3!1m2!1s0x4810db355b4f5cb3%3A0x4170044be6b9806b!2sLa%20Cr%C3%AAperie%20Roulante!5e0")
+FICHE_GOOGLE = "https://www.google.com/maps?cid=4715273533896884331"
+CARTE_TXT = {
+    "fr": ("Carte Google de la zone de La Crêperie Roulante", "Afficher la carte Google",
+           "En l'affichant, vous acceptez que Google reçoive votre adresse IP et dépose des cookies. "
+           '<a href="/politique-de-confidentialite#carte">En savoir plus</a>', "Ouvrir la fiche dans Google Maps"),
+    "en": ("Google map of the area served by La Crêperie Roulante", "Show the Google map",
+           "By showing it, you agree that Google receives your IP address and sets cookies. "
+           '<a href="/politique-de-confidentialite#carte">Learn more (FR)</a>', "Open the profile in Google Maps"),
+}
+
+
+def carte_google(lang, classe):
+    """Carte Google chargée au clic seulement : rien n'est demandé à Google avant l'accord du visiteur."""
+    titre, bouton, note, fiche = CARTE_TXT[lang]
+    return (f'<div class="carte-google {classe}"><div class="carte-google-cadre" data-carte="{CARTE_GOOGLE}!3m2!1s{lang}!2sfr" data-titre="{titre}">'
+            f'<img src="/images/carte-apercu.svg" alt="" width="830" height="600" loading="lazy" decoding="async">'
+            f'<div class="carte-google-accord"><button type="button" class="btn btn-primary">{bouton}</button><p>{note}</p></div></div>'
+            f'<p class="carte-google-lien"><a href="{FICHE_GOOGLE}" target="_blank" rel="noopener">{fiche}</a></p></div>')
+
+
+def carte_pied(lang):
+    return f'<!-- carte-pied:debut -->{carte_google(lang, "carte-google-pied")}<!-- carte-pied:fin -->'
+
+
 def footer(page):
     ui = UI[page["lang"]]
     f = ui["footer"]
@@ -553,6 +579,7 @@ def footer(page):
         <p class="footer-zone">{f["zone"]}</p>
       </div>
     </div>
+    {carte_pied(page["lang"])}
     <div class="footer-bottom">
       <span>© <span class="annee"></span> {f["droits"]}</span>
       <div class="footer-liens">
@@ -720,7 +747,7 @@ def rendre_page(page, index):
 
 
 def synchroniser_pages_main(pages):
-    """Recopie le menu et le bouton d'appel dans les pages faites main (entre leurs marqueurs)."""
+    """Recopie le menu, le bouton d'appel et les cartes dans les pages faites main (entre leurs marqueurs)."""
     for p in pages:
         if p["gabarit"] != "aucun":
             continue
@@ -731,6 +758,9 @@ def synchroniser_pages_main(pages):
         avant = s
         s = re.sub(r"<!-- nav:debut -->.*?<!-- nav:fin -->", lambda m: liens_nav(p["lang"], p["adresse"], p.get("nav_actif")), s, flags=re.S)
         s = re.sub(r"<!-- appel:debut -->.*?<!-- appel:fin -->", lambda m: appel_flottant(p["lang"]), s, flags=re.S)
+        s = re.sub(r"<!-- carte-pied:debut -->.*?<!-- carte-pied:fin -->", lambda m: carte_pied(p["lang"]), s, flags=re.S)
+        s = re.sub(r"<!-- carte-accueil:debut -->.*?<!-- carte-accueil:fin -->",
+                   lambda m: f'<!-- carte-accueil:debut -->{carte_google(p["lang"], "carte-google-accueil")}<!-- carte-accueil:fin -->', s, flags=re.S)
         if s != avant:
             f.write_text(s, encoding="utf-8", newline="\n")
 

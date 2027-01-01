@@ -746,6 +746,21 @@
     });
   }
 
+  /* Carte Google : chargée au clic, jamais avant */
+  $$('.carte-google-cadre').forEach(function (cadre) {
+    var bouton = $('button', cadre);
+    if (!bouton) return;
+    bouton.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = cadre.getAttribute('data-carte');
+      f.title = cadre.getAttribute('data-titre');
+      f.setAttribute('allowfullscreen', '');
+      f.tabIndex = 0;
+      cadre.replaceChildren(f);
+      f.focus({ preventScroll: true });
+    });
+  });
+
   /* Année du pied de page */
   $$('.annee').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   var annee = document.getElementById('year');
